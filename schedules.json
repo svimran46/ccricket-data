@@ -1,8 +1,8 @@
 {
   "metadata": {
     "title": "Cricket Match Schedules & Broadcasters",
-    "last_updated_utc": "2026-11-29T23:23:00.956596+00:00",
-    "total_matches": 68,
+    "last_updated_utc": "2026-11-30T04:37:04.080883+00:00",
+    "total_matches": 66,
     "categories": [
       "International",
       "T20 Leagues",
@@ -1617,56 +1617,6 @@
       ]
     },
     {
-      "match_id": 171341,
-      "category": "Domestic",
-      "series": "Plunket Shield 2026-27",
-      "match_desc": "6th Match, Day 3",
-      "match_format": "TEST",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "MON, NOV 30 2026",
-        "time_utc": "2026-11-29 21:30 UTC",
-        "timestamp_millis": 1795987800000
-      },
-      "teams": {
-        "team1": {
-          "id": 186,
-          "name": "Auckland",
-          "short_name": "AKL"
-        },
-        "team2": {
-          "id": 312,
-          "name": "Canterbury",
-          "short_name": "CNTBRY"
-        }
-      },
-      "venue": {
-        "ground": "Eden Park Outer Oval",
-        "city": "Auckland",
-        "country": "New Zealand"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
       "match_id": 178610,
       "category": "Domestic",
       "series": "Indian Softball Cricket League 2026",
@@ -1844,56 +1794,6 @@
         "ground": "Acharya Stadium",
         "city": "Bengaluru",
         "country": "India"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 171341,
-      "category": "Domestic",
-      "series": "Plunket Shield 2026-27",
-      "match_desc": "6th Match, Day 4",
-      "match_format": "TEST",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "TUE, DEC 01 2026",
-        "time_utc": "2026-11-30 21:30 UTC",
-        "timestamp_millis": 1796074200000
-      },
-      "teams": {
-        "team1": {
-          "id": 186,
-          "name": "Auckland",
-          "short_name": "AKL"
-        },
-        "team2": {
-          "id": 312,
-          "name": "Canterbury",
-          "short_name": "CNTBRY"
-        }
-      },
-      "venue": {
-        "ground": "Eden Park Outer Oval",
-        "city": "Auckland",
-        "country": "New Zealand"
       },
       "broadcasters": [
         {
