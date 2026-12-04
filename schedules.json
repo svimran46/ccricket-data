@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Cricket Match Schedules & Broadcasters",
-    "last_updated_utc": "2026-12-04T09:19:30.926440+00:00",
+    "last_updated_utc": "2026-12-04T19:56:32.150622+00:00",
     "total_matches": 81,
     "categories": [
       "International",
@@ -11,32 +11,32 @@
   },
   "matches": [
     {
-      "match_id": 178227,
+      "match_id": 178231,
       "category": "International",
       "series": "ICC Cricket World Cup Qualifier Play-off 2026",
-      "match_desc": "2nd Match",
+      "match_desc": "3rd Match",
       "match_format": "ODI",
       "status": "Scheduled",
       "schedule": {
-        "date": "FRI, DEC 04 2026",
-        "time_utc": "2026-12-04 03:15 UTC",
-        "timestamp_millis": 1796354100000
+        "date": "SAT, DEC 05 2026",
+        "time_utc": "2026-12-05 03:30 UTC",
+        "timestamp_millis": 1796441400000
       },
       "teams": {
         "team1": {
-          "id": 161,
-          "name": "Namibia",
-          "short_name": "NAM"
+          "id": 7,
+          "name": "United Arab Emirates",
+          "short_name": "UAE"
         },
         "team2": {
-          "id": 44,
-          "name": "Uganda",
-          "short_name": "UGA"
+          "id": 303,
+          "name": "Jersey",
+          "short_name": "JER"
         }
       },
       "venue": {
-        "ground": "Mulpani Cricket Ground",
-        "city": "Kathmandu",
+        "ground": "Tribhuvan University International Cricket Ground",
+        "city": "Kirtipur",
         "country": "Nepal"
       },
       "broadcasters": [
@@ -81,106 +81,6 @@
           "region": "Global",
           "type": "Digital",
           "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 185694,
-      "category": "International",
-      "series": "Gelephu Men's T20I Series, 2026",
-      "match_desc": "2nd Match",
-      "match_format": "T20",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "FRI, DEC 04 2026",
-        "time_utc": "2026-12-04 08:00 UTC",
-        "timestamp_millis": 1796371200000
-      },
-      "teams": {
-        "team1": {
-          "id": 563,
-          "name": "Maldives",
-          "short_name": "MDV"
-        },
-        "team2": {
-          "id": 384,
-          "name": "Thailand",
-          "short_name": "THAI"
-        }
-      },
-      "venue": {
-        "ground": "Gelephu International Cricket Ground",
-        "city": "Gelephu",
-        "country": "Bhutan"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 147983,
-      "category": "International",
-      "series": "Bangladesh tour of South Africa, 2026",
-      "match_desc": "2nd ODI",
-      "match_format": "ODI",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "FRI, DEC 04 2026",
-        "time_utc": "2026-12-04 11:30 UTC",
-        "timestamp_millis": 1796383800000
-      },
-      "teams": {
-        "team1": {
-          "id": 11,
-          "name": "South Africa",
-          "short_name": "RSA"
-        },
-        "team2": {
-          "id": 6,
-          "name": "Bangladesh",
-          "short_name": "BAN"
-        }
-      },
-      "venue": {
-        "ground": "St George's Park",
-        "city": "Gqeberha",
-        "country": "South Africa"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
         }
       ]
     },
@@ -211,80 +111,6 @@
       "venue": {
         "ground": "Mulpani Cricket Ground",
         "city": "Kathmandu",
-        "country": "Nepal"
-      },
-      "broadcasters": [
-        {
-          "channel": "Star Sports",
-          "region": "India / Subcontinent",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
-        },
-        {
-          "channel": "Disney+ Hotstar",
-          "region": "India / Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/hotstar.svg"
-        },
-        {
-          "channel": "Sky Sports Cricket",
-          "region": "United Kingdom",
-          "type": "TV & Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & Canada",
-          "type": "TV & Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        },
-        {
-          "channel": "Fox Cricket",
-          "region": "Australia",
-          "type": "TV & Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
-        },
-        {
-          "channel": "SuperSport",
-          "region": "South Africa",
-          "type": "TV & Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/supersport.svg"
-        },
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 178231,
-      "category": "International",
-      "series": "ICC Cricket World Cup Qualifier Play-off 2026",
-      "match_desc": "3rd Match",
-      "match_format": "ODI",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "SAT, DEC 05 2026",
-        "time_utc": "2026-12-05 03:30 UTC",
-        "timestamp_millis": 1796441400000
-      },
-      "teams": {
-        "team1": {
-          "id": 7,
-          "name": "United Arab Emirates",
-          "short_name": "UAE"
-        },
-        "team2": {
-          "id": 303,
-          "name": "Jersey",
-          "short_name": "JER"
-        }
-      },
-      "venue": {
-        "ground": "Tribhuvan University International Cricket Ground",
-        "city": "Kirtipur",
         "country": "Nepal"
       },
       "broadcasters": [
@@ -979,33 +805,243 @@
       ]
     },
     {
-      "match_id": 179487,
-      "category": "T20 Leagues",
-      "series": "Super 90 League 2026",
-      "match_desc": "2nd Match",
-      "match_format": "T20",
+      "match_id": 151217,
+      "category": "International",
+      "series": "New Zealand tour of Australia, 2026-27",
+      "match_desc": "1st Test, Day 1",
+      "match_format": "TEST",
       "status": "Scheduled",
       "schedule": {
-        "date": "FRI, DEC 04 2026",
-        "time_utc": "2026-12-04 08:00 UTC",
-        "timestamp_millis": 1796371200000
+        "date": "WED, DEC 09 2026",
+        "time_utc": "2026-12-09 02:20 UTC",
+        "timestamp_millis": 1796782800000
       },
       "teams": {
         "team1": {
-          "id": 3996,
-          "name": "Nairobi Lions",
-          "short_name": "NL"
+          "id": 4,
+          "name": "Australia",
+          "short_name": "AUS"
         },
         "team2": {
-          "id": 4007,
-          "name": "London Giants",
-          "short_name": "LG"
+          "id": 13,
+          "name": "New Zealand",
+          "short_name": "NZ"
         }
       },
       "venue": {
-        "ground": "Gymkhana Club Ground",
-        "city": "Nairobi",
-        "country": "Kenya"
+        "ground": "Perth Stadium",
+        "city": "Perth",
+        "country": "Australia"
+      },
+      "broadcasters": [
+        {
+          "channel": "Seven Network",
+          "region": "Australia (Host)",
+          "type": "Free-to-Air",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/channel7.svg"
+        },
+        {
+          "channel": "Fox Cricket",
+          "region": "Australia (Host)",
+          "type": "TV & Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
+        },
+        {
+          "channel": "Star Sports",
+          "region": "India",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
+        },
+        {
+          "channel": "TNT Sports",
+          "region": "United Kingdom",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/tnt_sports.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 178283,
+      "category": "International",
+      "series": "ICC Cricket World Cup Qualifier Play-off 2026",
+      "match_desc": "10th Match",
+      "match_format": "ODI",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "WED, DEC 09 2026",
+        "time_utc": "2026-12-09 03:15 UTC",
+        "timestamp_millis": 1796786100000
+      },
+      "teams": {
+        "team1": {
+          "id": 303,
+          "name": "Jersey",
+          "short_name": "JER"
+        },
+        "team2": {
+          "id": 44,
+          "name": "Uganda",
+          "short_name": "UGA"
+        }
+      },
+      "venue": {
+        "ground": "Mulpani Cricket Ground",
+        "city": "Kathmandu",
+        "country": "Nepal"
+      },
+      "broadcasters": [
+        {
+          "channel": "Star Sports",
+          "region": "India / Subcontinent",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
+        },
+        {
+          "channel": "Disney+ Hotstar",
+          "region": "India / Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/hotstar.svg"
+        },
+        {
+          "channel": "Sky Sports Cricket",
+          "region": "United Kingdom",
+          "type": "TV & Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & Canada",
+          "type": "TV & Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        },
+        {
+          "channel": "Fox Cricket",
+          "region": "Australia",
+          "type": "TV & Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
+        },
+        {
+          "channel": "SuperSport",
+          "region": "South Africa",
+          "type": "TV & Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/supersport.svg"
+        },
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 178280,
+      "category": "International",
+      "series": "ICC Cricket World Cup Qualifier Play-off 2026",
+      "match_desc": "9th Match",
+      "match_format": "ODI",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "WED, DEC 09 2026",
+        "time_utc": "2026-12-09 03:15 UTC",
+        "timestamp_millis": 1796786100000
+      },
+      "teams": {
+        "team1": {
+          "id": 26,
+          "name": "Canada",
+          "short_name": "CAN"
+        },
+        "team2": {
+          "id": 527,
+          "name": "Italy",
+          "short_name": "ITA"
+        }
+      },
+      "venue": {
+        "ground": "Tribhuvan University International Cricket Ground",
+        "city": "Kirtipur",
+        "country": "Nepal"
+      },
+      "broadcasters": [
+        {
+          "channel": "Star Sports",
+          "region": "India / Subcontinent",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
+        },
+        {
+          "channel": "Disney+ Hotstar",
+          "region": "India / Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/hotstar.svg"
+        },
+        {
+          "channel": "Sky Sports Cricket",
+          "region": "United Kingdom",
+          "type": "TV & Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & Canada",
+          "type": "TV & Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        },
+        {
+          "channel": "Fox Cricket",
+          "region": "Australia",
+          "type": "TV & Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
+        },
+        {
+          "channel": "SuperSport",
+          "region": "South Africa",
+          "type": "TV & Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/supersport.svg"
+        },
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 185701,
+      "category": "International",
+      "series": "Gelephu Men's T20I Series, 2026",
+      "match_desc": "9th Match",
+      "match_format": "T20",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "WED, DEC 09 2026",
+        "time_utc": "2026-12-09 04:00 UTC",
+        "timestamp_millis": 1796788800000
+      },
+      "teams": {
+        "team1": {
+          "id": 543,
+          "name": "Bahrain",
+          "short_name": "BHR"
+        },
+        "team2": {
+          "id": 384,
+          "name": "Thailand",
+          "short_name": "THAI"
+        }
+      },
+      "venue": {
+        "ground": "Gelephu International Cricket Ground",
+        "city": "Gelephu",
+        "country": "Bhutan"
       },
       "broadcasters": [
         {
@@ -1029,33 +1065,33 @@
       ]
     },
     {
-      "match_id": 179498,
-      "category": "T20 Leagues",
-      "series": "Super 90 League 2026",
-      "match_desc": "3rd Match",
+      "match_id": 185702,
+      "category": "International",
+      "series": "Gelephu Men's T20I Series, 2026",
+      "match_desc": "10th Match",
       "match_format": "T20",
       "status": "Scheduled",
       "schedule": {
-        "date": "FRI, DEC 04 2026",
-        "time_utc": "2026-12-04 11:00 UTC",
-        "timestamp_millis": 1796382000000
+        "date": "WED, DEC 09 2026",
+        "time_utc": "2026-12-09 08:00 UTC",
+        "timestamp_millis": 1796803200000
       },
       "teams": {
         "team1": {
-          "id": 4029,
-          "name": "Haryana Warriors",
-          "short_name": "HW"
+          "id": 563,
+          "name": "Maldives",
+          "short_name": "MDV"
         },
         "team2": {
-          "id": 3963,
-          "name": "Delhi Royals",
-          "short_name": "DR"
+          "id": 4083,
+          "name": "Nepal A",
+          "short_name": "NEP A"
         }
       },
       "venue": {
-        "ground": "Gymkhana Club Ground",
-        "city": "Nairobi",
-        "country": "Kenya"
+        "ground": "Gelephu International Cricket Ground",
+        "city": "Gelephu",
+        "country": "Bhutan"
       },
       "broadcasters": [
         {
@@ -1079,33 +1115,33 @@
       ]
     },
     {
-      "match_id": 165421,
-      "category": "T20 Leagues",
-      "series": "Syed Mushtaq Ali Trophy Elite 2026",
-      "match_desc": "11th Match, Super League, Group B",
-      "match_format": "T20",
+      "match_id": 176459,
+      "category": "International",
+      "series": "England tour of South Africa, 2026-27",
+      "match_desc": "2 Days Warm-Up Match, Day 1",
+      "match_format": "TEST",
       "status": "Scheduled",
       "schedule": {
-        "date": "FRI, DEC 04 2026",
-        "time_utc": "2026-12-04 11:00 UTC",
-        "timestamp_millis": 1796382000000
+        "date": "WED, DEC 09 2026",
+        "time_utc": "2026-12-09 07:30 UTC",
+        "timestamp_millis": 1796801400000
       },
       "teams": {
         "team1": {
-          "id": 171,
-          "name": "Rajasthan",
-          "short_name": "RAJ"
+          "id": 267,
+          "name": "Cricket South Africa Invitation XI",
+          "short_name": "CSA Inv XI"
         },
         "team2": {
-          "id": 95,
-          "name": "Mumbai",
-          "short_name": "MUM"
+          "id": 9,
+          "name": "England",
+          "short_name": "ENG"
         }
       },
       "venue": {
-        "ground": "Vidarbha Cricket Association Ground, Civil Lines",
-        "city": "Nagpur",
-        "country": "India"
+        "ground": "Kingsmead",
+        "city": "Durban",
+        "country": "South Africa"
       },
       "broadcasters": [
         {
@@ -1129,83 +1165,33 @@
       ]
     },
     {
-      "match_id": 165431,
-      "category": "T20 Leagues",
-      "series": "Syed Mushtaq Ali Trophy Elite 2026",
-      "match_desc": "12th Match, Super League, Group A",
+      "match_id": 179674,
+      "category": "International",
+      "series": "Uzbekistan tour of Singapore, 2026",
+      "match_desc": "1st T20I",
       "match_format": "T20",
       "status": "Scheduled",
       "schedule": {
-        "date": "FRI, DEC 04 2026",
-        "time_utc": "2026-12-04 11:00 UTC",
-        "timestamp_millis": 1796382000000
+        "date": "WED, DEC 09 2026",
+        "time_utc": "2026-12-09 10:00 UTC",
+        "timestamp_millis": 1796810400000
       },
       "teams": {
         "team1": {
-          "id": 81,
-          "name": "Delhi",
-          "short_name": "DEL"
+          "id": 190,
+          "name": "Singapore",
+          "short_name": "SIN"
         },
         "team2": {
-          "id": 244,
-          "name": "Kerala",
-          "short_name": "KER"
+          "id": 3433,
+          "name": "Uzbekistan",
+          "short_name": "UZ"
         }
       },
       "venue": {
-        "ground": "Vidarbha Cricket Association Stadium, Jamtha",
-        "city": "Nagpur",
-        "country": "India"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 175370,
-      "category": "T20 Leagues",
-      "series": "International League T20 2026",
-      "match_desc": "18th Match",
-      "match_format": "T20",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "FRI, DEC 04 2026",
-        "time_utc": "2026-12-04 14:30 UTC",
-        "timestamp_millis": 1796394600000
-      },
-      "teams": {
-        "team1": {
-          "id": 1312,
-          "name": "Sharjah Warriorz",
-          "short_name": "SW"
-        },
-        "team2": {
-          "id": 1326,
-          "name": "Desert Vipers",
-          "short_name": "DV"
-        }
-      },
-      "venue": {
-        "ground": "Sharjah Cricket Stadium",
-        "city": "Sharjah",
-        "country": "United Arab Emirates"
+        "ground": "Singapore National Cricket Ground",
+        "city": "Singapore",
+        "country": "Singapore"
       },
       "broadcasters": [
         {
@@ -1237,8 +1223,8 @@
       "status": "Scheduled",
       "schedule": {
         "date": "SAT, DEC 05 2026",
-        "time_utc": "2026-12-05 08:00 UTC",
-        "timestamp_millis": 1796457600000
+        "time_utc": "2026-12-05 08:30 UTC",
+        "timestamp_millis": 1796459400000
       },
       "teams": {
         "team1": {
@@ -1287,8 +1273,8 @@
       "status": "Scheduled",
       "schedule": {
         "date": "SAT, DEC 05 2026",
-        "time_utc": "2026-12-05 11:00 UTC",
-        "timestamp_millis": 1796468400000
+        "time_utc": "2026-12-05 11:30 UTC",
+        "timestamp_millis": 1796470200000
       },
       "teams": {
         "team1": {
@@ -1387,8 +1373,8 @@
       "status": "Scheduled",
       "schedule": {
         "date": "SUN, DEC 06 2026",
-        "time_utc": "2026-12-06 08:00 UTC",
-        "timestamp_millis": 1796544000000
+        "time_utc": "2026-12-06 08:30 UTC",
+        "timestamp_millis": 1796545800000
       },
       "teams": {
         "team1": {
@@ -1437,8 +1423,8 @@
       "status": "Scheduled",
       "schedule": {
         "date": "SUN, DEC 06 2026",
-        "time_utc": "2026-12-06 11:00 UTC",
-        "timestamp_millis": 1796554800000
+        "time_utc": "2026-12-06 11:30 UTC",
+        "timestamp_millis": 1796556600000
       },
       "teams": {
         "team1": {
@@ -1637,8 +1623,8 @@
       "status": "Scheduled",
       "schedule": {
         "date": "MON, DEC 07 2026",
-        "time_utc": "2026-12-07 08:00 UTC",
-        "timestamp_millis": 1796630400000
+        "time_utc": "2026-12-07 08:30 UTC",
+        "timestamp_millis": 1796632200000
       },
       "teams": {
         "team1": {
@@ -1687,8 +1673,8 @@
       "status": "Scheduled",
       "schedule": {
         "date": "MON, DEC 07 2026",
-        "time_utc": "2026-12-07 11:00 UTC",
-        "timestamp_millis": 1796641200000
+        "time_utc": "2026-12-07 11:30 UTC",
+        "timestamp_millis": 1796643000000
       },
       "teams": {
         "team1": {
@@ -1787,8 +1773,8 @@
       "status": "Scheduled",
       "schedule": {
         "date": "TUE, DEC 08 2026",
-        "time_utc": "2026-12-08 08:00 UTC",
-        "timestamp_millis": 1796716800000
+        "time_utc": "2026-12-08 08:30 UTC",
+        "timestamp_millis": 1796718600000
       },
       "teams": {
         "team1": {
@@ -1837,8 +1823,8 @@
       "status": "Scheduled",
       "schedule": {
         "date": "TUE, DEC 08 2026",
-        "time_utc": "2026-12-08 11:00 UTC",
-        "timestamp_millis": 1796727600000
+        "time_utc": "2026-12-08 11:30 UTC",
+        "timestamp_millis": 1796729400000
       },
       "teams": {
         "team1": {
@@ -1929,405 +1915,33 @@
       ]
     },
     {
-      "match_id": 166713,
-      "category": "Domestic",
-      "series": "Sheffield Shield 2026-27",
-      "match_desc": "17th Match, Day 2",
-      "match_format": "TEST",
+      "match_id": 179567,
+      "category": "T20 Leagues",
+      "series": "Super 90 League 2026",
+      "match_desc": "12th Match",
+      "match_format": "T20",
       "status": "Scheduled",
       "schedule": {
-        "date": "FRI, DEC 04 2026",
-        "time_utc": "2026-12-03 23:30 UTC",
-        "timestamp_millis": 1796340600000
+        "date": "WED, DEC 09 2026",
+        "time_utc": "2026-12-09 08:30 UTC",
+        "timestamp_millis": 1796805000000
       },
       "teams": {
         "team1": {
-          "id": 52,
-          "name": "Victoria",
-          "short_name": "VIC"
+          "id": 3974,
+          "name": "Punjab Titans",
+          "short_name": "PT"
         },
         "team2": {
-          "id": 164,
-          "name": "Queensland",
-          "short_name": "QL"
+          "id": 4018,
+          "name": "Eldoret Tigers",
+          "short_name": "ET"
         }
       },
       "venue": {
-        "ground": "Melbourne Cricket Ground",
-        "city": "Melbourne",
-        "country": "Australia"
-      },
-      "broadcasters": [
-        {
-          "channel": "Seven Network",
-          "region": "Australia",
-          "type": "Free-to-Air TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/channel7.svg"
-        },
-        {
-          "channel": "Fox Cricket",
-          "region": "Australia",
-          "type": "Subscription TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
-        },
-        {
-          "channel": "Star Sports",
-          "region": "India",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
-        },
-        {
-          "channel": "Sky Sports Cricket",
-          "region": "United Kingdom",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 166703,
-      "category": "Domestic",
-      "series": "Sheffield Shield 2026-27",
-      "match_desc": "16th Match, Day 2",
-      "match_format": "TEST",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "FRI, DEC 04 2026",
-        "time_utc": "2026-12-03 23:30 UTC",
-        "timestamp_millis": 1796340600000
-      },
-      "teams": {
-        "team1": {
-          "id": 104,
-          "name": "New South Wales",
-          "short_name": "NSW"
-        },
-        "team2": {
-          "id": 87,
-          "name": "Western Australia",
-          "short_name": "WA"
-        }
-      },
-      "venue": {
-        "ground": "Sydney Cricket Ground",
-        "city": "Sydney",
-        "country": "Australia"
-      },
-      "broadcasters": [
-        {
-          "channel": "Seven Network",
-          "region": "Australia",
-          "type": "Free-to-Air TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/channel7.svg"
-        },
-        {
-          "channel": "Fox Cricket",
-          "region": "Australia",
-          "type": "Subscription TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
-        },
-        {
-          "channel": "Star Sports",
-          "region": "India",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
-        },
-        {
-          "channel": "Sky Sports Cricket",
-          "region": "United Kingdom",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 166720,
-      "category": "Domestic",
-      "series": "Sheffield Shield 2026-27",
-      "match_desc": "18th Match, Day 2",
-      "match_format": "TEST",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "FRI, DEC 04 2026",
-        "time_utc": "2026-12-04 00:00 UTC",
-        "timestamp_millis": 1796342400000
-      },
-      "teams": {
-        "team1": {
-          "id": 158,
-          "name": "South Australia",
-          "short_name": "SAUS"
-        },
-        "team2": {
-          "id": 166,
-          "name": "Tasmania",
-          "short_name": "TAS"
-        }
-      },
-      "venue": {
-        "ground": "Adelaide Oval",
-        "city": "Adelaide",
-        "country": "Australia"
-      },
-      "broadcasters": [
-        {
-          "channel": "Seven Network",
-          "region": "Australia",
-          "type": "Free-to-Air TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/channel7.svg"
-        },
-        {
-          "channel": "Fox Cricket",
-          "region": "Australia",
-          "type": "Subscription TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
-        },
-        {
-          "channel": "Star Sports",
-          "region": "India",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
-        },
-        {
-          "channel": "Sky Sports Cricket",
-          "region": "United Kingdom",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 171850,
-      "category": "Domestic",
-      "series": "CSA Four-Day Series Division One 2026-27",
-      "match_desc": "18th Match, Day 2",
-      "match_format": "TEST",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "FRI, DEC 04 2026",
-        "time_utc": "2026-12-04 08:00 UTC",
-        "timestamp_millis": 1796371200000
-      },
-      "teams": {
-        "team1": {
-          "id": 281,
-          "name": "Knights",
-          "short_name": "KNG"
-        },
-        "team2": {
-          "id": 155,
-          "name": "Warriors",
-          "short_name": "WAR"
-        }
-      },
-      "venue": {
-        "ground": "Mangaung Oval",
-        "city": "Bloemfontein",
-        "country": "South Africa"
-      },
-      "broadcasters": [
-        {
-          "channel": "SuperSport",
-          "region": "South Africa",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/supersport.svg"
-        },
-        {
-          "channel": "Sports18",
-          "region": "India",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sports18.svg"
-        },
-        {
-          "channel": "JioCinema",
-          "region": "India",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/jiocinema.svg"
-        },
-        {
-          "channel": "Sky Sports Cricket",
-          "region": "United Kingdom",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 171840,
-      "category": "Domestic",
-      "series": "CSA Four-Day Series Division One 2026-27",
-      "match_desc": "17th Match, Day 2",
-      "match_format": "TEST",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "FRI, DEC 04 2026",
-        "time_utc": "2026-12-04 08:00 UTC",
-        "timestamp_millis": 1796371200000
-      },
-      "teams": {
-        "team1": {
-          "id": 90,
-          "name": "Dolphins",
-          "short_name": "DOL"
-        },
-        "team2": {
-          "id": 1759,
-          "name": "Boland",
-          "short_name": "BOL"
-        }
-      },
-      "venue": {
-        "ground": "Kingsmead",
-        "city": "Durban",
-        "country": "South Africa"
-      },
-      "broadcasters": [
-        {
-          "channel": "SuperSport",
-          "region": "South Africa",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/supersport.svg"
-        },
-        {
-          "channel": "Sports18",
-          "region": "India",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sports18.svg"
-        },
-        {
-          "channel": "JioCinema",
-          "region": "India",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/jiocinema.svg"
-        },
-        {
-          "channel": "Sky Sports Cricket",
-          "region": "United Kingdom",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 171851,
-      "category": "Domestic",
-      "series": "CSA Four-Day Series Division One 2026-27",
-      "match_desc": "19th Match, Day 2",
-      "match_format": "TEST",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "FRI, DEC 04 2026",
-        "time_utc": "2026-12-04 08:00 UTC",
-        "timestamp_millis": 1796371200000
-      },
-      "teams": {
-        "team1": {
-          "id": 89,
-          "name": "Titans",
-          "short_name": "TIT"
-        },
-        "team2": {
-          "id": 157,
-          "name": "Lions",
-          "short_name": "LIONS"
-        }
-      },
-      "venue": {
-        "ground": "SuperSport Park",
-        "city": "Centurion",
-        "country": "South Africa"
-      },
-      "broadcasters": [
-        {
-          "channel": "SuperSport",
-          "region": "South Africa",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/supersport.svg"
-        },
-        {
-          "channel": "Sports18",
-          "region": "India",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sports18.svg"
-        },
-        {
-          "channel": "JioCinema",
-          "region": "India",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/jiocinema.svg"
-        },
-        {
-          "channel": "Sky Sports Cricket",
-          "region": "United Kingdom",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 178123,
-      "category": "Domestic",
-      "series": "England Lions tour of South Africa, 2026",
-      "match_desc": "2nd Unofficial ODI",
-      "match_format": "ODI",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "FRI, DEC 04 2026",
-        "time_utc": "2026-12-04 08:00 UTC",
-        "timestamp_millis": 1796371200000
-      },
-      "teams": {
-        "team1": {
-          "id": 268,
-          "name": "South Africa A",
-          "short_name": "RSAA"
-        },
-        "team2": {
-          "id": 42,
-          "name": "England Lions",
-          "short_name": "ENGA"
-        }
-      },
-      "venue": {
-        "ground": "Boland Park",
-        "city": "Paarl",
-        "country": "South Africa"
+        "ground": "Gymkhana Club Ground",
+        "city": "Nairobi",
+        "country": "Kenya"
       },
       "broadcasters": [
         {
@@ -2351,33 +1965,33 @@
       ]
     },
     {
-      "match_id": 178710,
-      "category": "Domestic",
-      "series": "Indian Softball Cricket League 2026",
-      "match_desc": "34th Match, Group C",
+      "match_id": 179576,
+      "category": "T20 Leagues",
+      "series": "Super 90 League 2026",
+      "match_desc": "13th Match",
       "match_format": "T20",
       "status": "Scheduled",
       "schedule": {
-        "date": "FRI, DEC 04 2026",
-        "time_utc": "2026-12-04 09:30 UTC",
-        "timestamp_millis": 1796376600000
+        "date": "WED, DEC 09 2026",
+        "time_utc": "2026-12-09 11:30 UTC",
+        "timestamp_millis": 1796815800000
       },
       "teams": {
         "team1": {
-          "id": 3813,
-          "name": "Chola Kings Tamilnadu",
-          "short_name": "CKT"
+          "id": 4029,
+          "name": "Haryana Warriors",
+          "short_name": "HW"
         },
         "team2": {
-          "id": 3823,
-          "name": "Delhi Dare Strikers",
-          "short_name": "DDS"
+          "id": 3985,
+          "name": "Meru Thunders",
+          "short_name": "MT"
         }
       },
       "venue": {
-        "ground": "Acharya Stadium",
-        "city": "Bengaluru",
-        "country": "India"
+        "ground": "Gymkhana Club Ground",
+        "city": "Nairobi",
+        "country": "Kenya"
       },
       "broadcasters": [
         {
@@ -2401,133 +2015,33 @@
       ]
     },
     {
-      "match_id": 178713,
-      "category": "Domestic",
-      "series": "Indian Softball Cricket League 2026",
-      "match_desc": "35th Match, Group C",
+      "match_id": 175410,
+      "category": "T20 Leagues",
+      "series": "International League T20 2026",
+      "match_desc": "24th Match",
       "match_format": "T20",
       "status": "Scheduled",
       "schedule": {
-        "date": "FRI, DEC 04 2026",
-        "time_utc": "2026-12-04 11:30 UTC",
-        "timestamp_millis": 1796383800000
+        "date": "WED, DEC 09 2026",
+        "time_utc": "2026-12-09 14:30 UTC",
+        "timestamp_millis": 1796826600000
       },
       "teams": {
         "team1": {
-          "id": 3800,
-          "name": "UP Purvanchal",
-          "short_name": "UPP"
+          "id": 1312,
+          "name": "Sharjah Warriorz",
+          "short_name": "SW"
         },
         "team2": {
-          "id": 3793,
-          "name": "Assam Rhinos",
-          "short_name": "ASR"
+          "id": 1300,
+          "name": "Abu Dhabi Knight Riders",
+          "short_name": "ADKR"
         }
       },
       "venue": {
-        "ground": "Acharya Stadium",
-        "city": "Bengaluru",
-        "country": "India"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 178720,
-      "category": "Domestic",
-      "series": "Indian Softball Cricket League 2026",
-      "match_desc": "36th Match, Group C",
-      "match_format": "T20",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "FRI, DEC 04 2026",
-        "time_utc": "2026-12-04 13:30 UTC",
-        "timestamp_millis": 1796391000000
-      },
-      "teams": {
-        "team1": {
-          "id": 3783,
-          "name": "Gujarat Gladiators",
-          "short_name": "GG"
-        },
-        "team2": {
-          "id": 3780,
-          "name": "OD Kalinga Knights",
-          "short_name": "ODK"
-        }
-      },
-      "venue": {
-        "ground": "Acharya Stadium",
-        "city": "Bengaluru",
-        "country": "India"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 178723,
-      "category": "Domestic",
-      "series": "Indian Softball Cricket League 2026",
-      "match_desc": "37th Match, Group C",
-      "match_format": "T20",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "FRI, DEC 04 2026",
-        "time_utc": "2026-12-04 15:30 UTC",
-        "timestamp_millis": 1796398200000
-      },
-      "teams": {
-        "team1": {
-          "id": 3773,
-          "name": "WB Maa Dugga Warriors",
-          "short_name": "WBMW"
-        },
-        "team2": {
-          "id": 3823,
-          "name": "Delhi Dare Strikers",
-          "short_name": "DDS"
-        }
-      },
-      "venue": {
-        "ground": "Acharya Stadium",
-        "city": "Bengaluru",
-        "country": "India"
+        "ground": "Sharjah Cricket Stadium",
+        "city": "Sharjah",
+        "country": "United Arab Emirates"
       },
       "broadcasters": [
         {
@@ -2737,68 +2251,6 @@
       ]
     },
     {
-      "match_id": 171851,
-      "category": "Domestic",
-      "series": "CSA Four-Day Series Division One 2026-27",
-      "match_desc": "19th Match, Day 3",
-      "match_format": "TEST",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "SAT, DEC 05 2026",
-        "time_utc": "2026-12-05 08:00 UTC",
-        "timestamp_millis": 1796457600000
-      },
-      "teams": {
-        "team1": {
-          "id": 89,
-          "name": "Titans",
-          "short_name": "TIT"
-        },
-        "team2": {
-          "id": 157,
-          "name": "Lions",
-          "short_name": "LIONS"
-        }
-      },
-      "venue": {
-        "ground": "SuperSport Park",
-        "city": "Centurion",
-        "country": "South Africa"
-      },
-      "broadcasters": [
-        {
-          "channel": "SuperSport",
-          "region": "South Africa",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/supersport.svg"
-        },
-        {
-          "channel": "Sports18",
-          "region": "India",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sports18.svg"
-        },
-        {
-          "channel": "JioCinema",
-          "region": "India",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/jiocinema.svg"
-        },
-        {
-          "channel": "Sky Sports Cricket",
-          "region": "United Kingdom",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
       "match_id": 171850,
       "category": "Domestic",
       "series": "CSA Four-Day Series Division One 2026-27",
@@ -2887,6 +2339,68 @@
       "venue": {
         "ground": "Kingsmead",
         "city": "Durban",
+        "country": "South Africa"
+      },
+      "broadcasters": [
+        {
+          "channel": "SuperSport",
+          "region": "South Africa",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/supersport.svg"
+        },
+        {
+          "channel": "Sports18",
+          "region": "India",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sports18.svg"
+        },
+        {
+          "channel": "JioCinema",
+          "region": "India",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/jiocinema.svg"
+        },
+        {
+          "channel": "Sky Sports Cricket",
+          "region": "United Kingdom",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 171851,
+      "category": "Domestic",
+      "series": "CSA Four-Day Series Division One 2026-27",
+      "match_desc": "19th Match, Day 3",
+      "match_format": "TEST",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "SAT, DEC 05 2026",
+        "time_utc": "2026-12-05 08:00 UTC",
+        "timestamp_millis": 1796457600000
+      },
+      "teams": {
+        "team1": {
+          "id": 89,
+          "name": "Titans",
+          "short_name": "TIT"
+        },
+        "team2": {
+          "id": 157,
+          "name": "Lions",
+          "short_name": "LIONS"
+        }
+      },
+      "venue": {
+        "ground": "SuperSport Park",
+        "city": "Centurion",
         "country": "South Africa"
       },
       "broadcasters": [
@@ -3745,56 +3259,6 @@
       ]
     },
     {
-      "match_id": 171357,
-      "category": "Domestic",
-      "series": "Plunket Shield 2026-27",
-      "match_desc": "8th Match, Day 1",
-      "match_format": "TEST",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "MON, DEC 07 2026",
-        "time_utc": "2026-12-06 21:30 UTC",
-        "timestamp_millis": 1796592600000
-      },
-      "teams": {
-        "team1": {
-          "id": 294,
-          "name": "Northern Districts",
-          "short_name": "ND"
-        },
-        "team2": {
-          "id": 312,
-          "name": "Canterbury",
-          "short_name": "CNTBRY"
-        }
-      },
-      "venue": {
-        "ground": "Seddon Park",
-        "city": "Hamilton",
-        "country": "New Zealand"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
       "match_id": 171351,
       "category": "Domestic",
       "series": "Plunket Shield 2026-27",
@@ -3871,6 +3335,56 @@
       "venue": {
         "ground": "McLean Park",
         "city": "Napier",
+        "country": "New Zealand"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 171357,
+      "category": "Domestic",
+      "series": "Plunket Shield 2026-27",
+      "match_desc": "8th Match, Day 1",
+      "match_format": "TEST",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "MON, DEC 07 2026",
+        "time_utc": "2026-12-06 21:30 UTC",
+        "timestamp_millis": 1796592600000
+      },
+      "teams": {
+        "team1": {
+          "id": 294,
+          "name": "Northern Districts",
+          "short_name": "ND"
+        },
+        "team2": {
+          "id": 312,
+          "name": "Canterbury",
+          "short_name": "CNTBRY"
+        }
+      },
+      "venue": {
+        "ground": "Seddon Park",
+        "city": "Hamilton",
         "country": "New Zealand"
       },
       "broadcasters": [
@@ -4095,56 +3609,6 @@
       ]
     },
     {
-      "match_id": 171357,
-      "category": "Domestic",
-      "series": "Plunket Shield 2026-27",
-      "match_desc": "8th Match, Day 2",
-      "match_format": "TEST",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "TUE, DEC 08 2026",
-        "time_utc": "2026-12-07 21:30 UTC",
-        "timestamp_millis": 1796679000000
-      },
-      "teams": {
-        "team1": {
-          "id": 294,
-          "name": "Northern Districts",
-          "short_name": "ND"
-        },
-        "team2": {
-          "id": 312,
-          "name": "Canterbury",
-          "short_name": "CNTBRY"
-        }
-      },
-      "venue": {
-        "ground": "Seddon Park",
-        "city": "Hamilton",
-        "country": "New Zealand"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
       "match_id": 171351,
       "category": "Domestic",
       "series": "Plunket Shield 2026-27",
@@ -4221,6 +3685,56 @@
       "venue": {
         "ground": "McLean Park",
         "city": "Napier",
+        "country": "New Zealand"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 171357,
+      "category": "Domestic",
+      "series": "Plunket Shield 2026-27",
+      "match_desc": "8th Match, Day 2",
+      "match_format": "TEST",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "TUE, DEC 08 2026",
+        "time_utc": "2026-12-07 21:30 UTC",
+        "timestamp_millis": 1796679000000
+      },
+      "teams": {
+        "team1": {
+          "id": 294,
+          "name": "Northern Districts",
+          "short_name": "ND"
+        },
+        "team2": {
+          "id": 312,
+          "name": "Canterbury",
+          "short_name": "CNTBRY"
+        }
+      },
+      "venue": {
+        "ground": "Seddon Park",
+        "city": "Hamilton",
         "country": "New Zealand"
       },
       "broadcasters": [
@@ -4416,6 +3930,468 @@
           "id": 3807,
           "name": "Himachal Titans",
           "short_name": "HCT"
+        }
+      },
+      "venue": {
+        "ground": "Acharya Stadium",
+        "city": "Bengaluru",
+        "country": "India"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 171360,
+      "category": "Domestic",
+      "series": "Plunket Shield 2026-27",
+      "match_desc": "9th Match, Day 3",
+      "match_format": "TEST",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "WED, DEC 09 2026",
+        "time_utc": "2026-12-08 21:30 UTC",
+        "timestamp_millis": 1796765400000
+      },
+      "teams": {
+        "team1": {
+          "id": 313,
+          "name": "Central Districts",
+          "short_name": "CD"
+        },
+        "team2": {
+          "id": 105,
+          "name": "Otago",
+          "short_name": "OTG"
+        }
+      },
+      "venue": {
+        "ground": "McLean Park",
+        "city": "Napier",
+        "country": "New Zealand"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 171357,
+      "category": "Domestic",
+      "series": "Plunket Shield 2026-27",
+      "match_desc": "8th Match, Day 3",
+      "match_format": "TEST",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "WED, DEC 09 2026",
+        "time_utc": "2026-12-08 21:30 UTC",
+        "timestamp_millis": 1796765400000
+      },
+      "teams": {
+        "team1": {
+          "id": 294,
+          "name": "Northern Districts",
+          "short_name": "ND"
+        },
+        "team2": {
+          "id": 312,
+          "name": "Canterbury",
+          "short_name": "CNTBRY"
+        }
+      },
+      "venue": {
+        "ground": "Seddon Park",
+        "city": "Hamilton",
+        "country": "New Zealand"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 171351,
+      "category": "Domestic",
+      "series": "Plunket Shield 2026-27",
+      "match_desc": "7th Match, Day 3",
+      "match_format": "TEST",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "WED, DEC 09 2026",
+        "time_utc": "2026-12-08 21:30 UTC",
+        "timestamp_millis": 1796765400000
+      },
+      "teams": {
+        "team1": {
+          "id": 186,
+          "name": "Auckland",
+          "short_name": "AKL"
+        },
+        "team2": {
+          "id": 314,
+          "name": "Wellington",
+          "short_name": "WEL"
+        }
+      },
+      "venue": {
+        "ground": "Eden Park Outer Oval",
+        "city": "Auckland",
+        "country": "New Zealand"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 169721,
+      "category": "Domestic",
+      "series": "India A tour of Nepal, 2026",
+      "match_desc": "1st T20",
+      "match_format": "T20",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "WED, DEC 09 2026",
+        "time_utc": "2026-12-09 04:15 UTC",
+        "timestamp_millis": 1796789700000
+      },
+      "teams": {
+        "team1": {
+          "id": 72,
+          "name": "Nepal",
+          "short_name": "NEP"
+        },
+        "team2": {
+          "id": 78,
+          "name": "India A",
+          "short_name": "INDA"
+        }
+      },
+      "venue": {
+        "ground": "Tribhuvan University International Cricket Ground",
+        "city": "Kirtipur",
+        "country": "Nepal"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 171857,
+      "category": "Domestic",
+      "series": "CSA Four-Day Series Division One 2026-27",
+      "match_desc": "20th Match, Day 1",
+      "match_format": "TEST",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "WED, DEC 09 2026",
+        "time_utc": "2026-12-09 08:00 UTC",
+        "timestamp_millis": 1796803200000
+      },
+      "teams": {
+        "team1": {
+          "id": 922,
+          "name": "North West - Eastvaal Renault Dragons",
+          "short_name": "NWEST"
+        },
+        "team2": {
+          "id": 917,
+          "name": "Western Province",
+          "short_name": "WPR"
+        }
+      },
+      "venue": {
+        "ground": "Senwes Park",
+        "city": "Potchefstroom",
+        "country": "South Africa"
+      },
+      "broadcasters": [
+        {
+          "channel": "SuperSport",
+          "region": "South Africa",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/supersport.svg"
+        },
+        {
+          "channel": "Sports18",
+          "region": "India",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sports18.svg"
+        },
+        {
+          "channel": "JioCinema",
+          "region": "India",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/jiocinema.svg"
+        },
+        {
+          "channel": "Sky Sports Cricket",
+          "region": "United Kingdom",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 178873,
+      "category": "Domestic",
+      "series": "Indian Softball Cricket League 2026",
+      "match_desc": "54th Match, Group C",
+      "match_format": "T20",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "WED, DEC 09 2026",
+        "time_utc": "2026-12-09 09:30 UTC",
+        "timestamp_millis": 1796808600000
+      },
+      "teams": {
+        "team1": {
+          "id": 3773,
+          "name": "WB Maa Dugga Warriors",
+          "short_name": "WBMW"
+        },
+        "team2": {
+          "id": 3813,
+          "name": "Chola Kings Tamilnadu",
+          "short_name": "CKT"
+        }
+      },
+      "venue": {
+        "ground": "Acharya Stadium",
+        "city": "Bengaluru",
+        "country": "India"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 178881,
+      "category": "Domestic",
+      "series": "Indian Softball Cricket League 2026",
+      "match_desc": "55th Match, Group C",
+      "match_format": "T20",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "WED, DEC 09 2026",
+        "time_utc": "2026-12-09 11:30 UTC",
+        "timestamp_millis": 1796815800000
+      },
+      "teams": {
+        "team1": {
+          "id": 3807,
+          "name": "Himachal Titans",
+          "short_name": "HCT"
+        },
+        "team2": {
+          "id": 3780,
+          "name": "OD Kalinga Knights",
+          "short_name": "ODK"
+        }
+      },
+      "venue": {
+        "ground": "Acharya Stadium",
+        "city": "Bengaluru",
+        "country": "India"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 178890,
+      "category": "Domestic",
+      "series": "Indian Softball Cricket League 2026",
+      "match_desc": "56th Match, Group C",
+      "match_format": "T20",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "WED, DEC 09 2026",
+        "time_utc": "2026-12-09 13:30 UTC",
+        "timestamp_millis": 1796823000000
+      },
+      "teams": {
+        "team1": {
+          "id": 3793,
+          "name": "Assam Rhinos",
+          "short_name": "ASR"
+        },
+        "team2": {
+          "id": 3773,
+          "name": "WB Maa Dugga Warriors",
+          "short_name": "WBMW"
+        }
+      },
+      "venue": {
+        "ground": "Acharya Stadium",
+        "city": "Bengaluru",
+        "country": "India"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 178891,
+      "category": "Domestic",
+      "series": "Indian Softball Cricket League 2026",
+      "match_desc": "57th Match, Group C",
+      "match_format": "T20",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "WED, DEC 09 2026",
+        "time_utc": "2026-12-09 15:30 UTC",
+        "timestamp_millis": 1796830200000
+      },
+      "teams": {
+        "team1": {
+          "id": 3813,
+          "name": "Chola Kings Tamilnadu",
+          "short_name": "CKT"
+        },
+        "team2": {
+          "id": 3800,
+          "name": "UP Purvanchal",
+          "short_name": "UPP"
         }
       },
       "venue": {
