@@ -1,8 +1,8 @@
 {
   "metadata": {
     "title": "Cricket Match Schedules & Broadcasters",
-    "last_updated_utc": "2026-12-05T23:30:05.250880+00:00",
-    "total_matches": 84,
+    "last_updated_utc": "2026-12-06T04:23:31.574518+00:00",
+    "total_matches": 83,
     "categories": [
       "International",
       "T20 Leagues",
@@ -11,10 +11,10 @@
   },
   "matches": [
     {
-      "match_id": 178250,
+      "match_id": 178260,
       "category": "International",
       "series": "ICC Cricket World Cup Qualifier Play-off 2026",
-      "match_desc": "5th Match",
+      "match_desc": "6th Match",
       "match_format": "ODI",
       "status": "Scheduled",
       "schedule": {
@@ -24,19 +24,19 @@
       },
       "teams": {
         "team1": {
-          "id": 72,
-          "name": "Nepal",
-          "short_name": "NEP"
+          "id": 527,
+          "name": "Italy",
+          "short_name": "ITA"
         },
         "team2": {
-          "id": 44,
-          "name": "Uganda",
-          "short_name": "UGA"
+          "id": 161,
+          "name": "Namibia",
+          "short_name": "NAM"
         }
       },
       "venue": {
-        "ground": "Tribhuvan University International Cricket Ground",
-        "city": "Kirtipur",
+        "ground": "Mulpani Cricket Ground",
+        "city": "Kathmandu",
         "country": "Nepal"
       },
       "broadcasters": [
@@ -85,10 +85,10 @@
       ]
     },
     {
-      "match_id": 178260,
+      "match_id": 178250,
       "category": "International",
       "series": "ICC Cricket World Cup Qualifier Play-off 2026",
-      "match_desc": "6th Match",
+      "match_desc": "5th Match",
       "match_format": "ODI",
       "status": "Scheduled",
       "schedule": {
@@ -98,19 +98,19 @@
       },
       "teams": {
         "team1": {
-          "id": 527,
-          "name": "Italy",
-          "short_name": "ITA"
+          "id": 72,
+          "name": "Nepal",
+          "short_name": "NEP"
         },
         "team2": {
-          "id": 161,
-          "name": "Namibia",
-          "short_name": "NAM"
+          "id": 44,
+          "name": "Uganda",
+          "short_name": "UGA"
         }
       },
       "venue": {
-        "ground": "Mulpani Cricket Ground",
-        "city": "Kathmandu",
+        "ground": "Tribhuvan University International Cricket Ground",
+        "city": "Kirtipur",
         "country": "Nepal"
       },
       "broadcasters": [
@@ -619,10 +619,10 @@
       ]
     },
     {
-      "match_id": 178280,
+      "match_id": 178283,
       "category": "International",
       "series": "ICC Cricket World Cup Qualifier Play-off 2026",
-      "match_desc": "9th Match",
+      "match_desc": "10th Match",
       "match_format": "ODI",
       "status": "Scheduled",
       "schedule": {
@@ -632,19 +632,19 @@
       },
       "teams": {
         "team1": {
-          "id": 26,
-          "name": "Canada",
-          "short_name": "CAN"
+          "id": 303,
+          "name": "Jersey",
+          "short_name": "JER"
         },
         "team2": {
-          "id": 527,
-          "name": "Italy",
-          "short_name": "ITA"
+          "id": 44,
+          "name": "Uganda",
+          "short_name": "UGA"
         }
       },
       "venue": {
-        "ground": "Tribhuvan University International Cricket Ground",
-        "city": "Kirtipur",
+        "ground": "Mulpani Cricket Ground",
+        "city": "Kathmandu",
         "country": "Nepal"
       },
       "broadcasters": [
@@ -693,10 +693,10 @@
       ]
     },
     {
-      "match_id": 178283,
+      "match_id": 178280,
       "category": "International",
       "series": "ICC Cricket World Cup Qualifier Play-off 2026",
-      "match_desc": "10th Match",
+      "match_desc": "9th Match",
       "match_format": "ODI",
       "status": "Scheduled",
       "schedule": {
@@ -706,19 +706,19 @@
       },
       "teams": {
         "team1": {
-          "id": 303,
-          "name": "Jersey",
-          "short_name": "JER"
+          "id": 26,
+          "name": "Canada",
+          "short_name": "CAN"
         },
         "team2": {
-          "id": 44,
-          "name": "Uganda",
-          "short_name": "UGA"
+          "id": 527,
+          "name": "Italy",
+          "short_name": "ITA"
         }
       },
       "venue": {
-        "ground": "Mulpani Cricket Ground",
-        "city": "Kathmandu",
+        "ground": "Tribhuvan University International Cricket Ground",
+        "city": "Kirtipur",
         "country": "Nepal"
       },
       "broadcasters": [
@@ -2127,68 +2127,6 @@
       ]
     },
     {
-      "match_id": 166703,
-      "category": "Domestic",
-      "series": "Sheffield Shield 2026-27",
-      "match_desc": "16th Match, Day 4",
-      "match_format": "TEST",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "SUN, DEC 06 2026",
-        "time_utc": "2026-12-05 23:30 UTC",
-        "timestamp_millis": 1796513400000
-      },
-      "teams": {
-        "team1": {
-          "id": 104,
-          "name": "New South Wales",
-          "short_name": "NSW"
-        },
-        "team2": {
-          "id": 87,
-          "name": "Western Australia",
-          "short_name": "WA"
-        }
-      },
-      "venue": {
-        "ground": "Sydney Cricket Ground",
-        "city": "Sydney",
-        "country": "Australia"
-      },
-      "broadcasters": [
-        {
-          "channel": "Seven Network",
-          "region": "Australia",
-          "type": "Free-to-Air TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/channel7.svg"
-        },
-        {
-          "channel": "Fox Cricket",
-          "region": "Australia",
-          "type": "Subscription TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
-        },
-        {
-          "channel": "Star Sports",
-          "region": "India",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
-        },
-        {
-          "channel": "Sky Sports Cricket",
-          "region": "United Kingdom",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
       "match_id": 166720,
       "category": "Domestic",
       "series": "Sheffield Shield 2026-27",
@@ -2235,68 +2173,6 @@
           "region": "India",
           "type": "TV",
           "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
-        },
-        {
-          "channel": "Sky Sports Cricket",
-          "region": "United Kingdom",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 171850,
-      "category": "Domestic",
-      "series": "CSA Four-Day Series Division One 2026-27",
-      "match_desc": "18th Match, Day 4",
-      "match_format": "TEST",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "SUN, DEC 06 2026",
-        "time_utc": "2026-12-06 08:00 UTC",
-        "timestamp_millis": 1796544000000
-      },
-      "teams": {
-        "team1": {
-          "id": 281,
-          "name": "Knights",
-          "short_name": "KNG"
-        },
-        "team2": {
-          "id": 155,
-          "name": "Warriors",
-          "short_name": "WAR"
-        }
-      },
-      "venue": {
-        "ground": "Mangaung Oval",
-        "city": "Bloemfontein",
-        "country": "South Africa"
-      },
-      "broadcasters": [
-        {
-          "channel": "SuperSport",
-          "region": "South Africa",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/supersport.svg"
-        },
-        {
-          "channel": "Sports18",
-          "region": "India",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sports18.svg"
-        },
-        {
-          "channel": "JioCinema",
-          "region": "India",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/jiocinema.svg"
         },
         {
           "channel": "Sky Sports Cricket",
@@ -2401,6 +2277,68 @@
       "venue": {
         "ground": "SuperSport Park",
         "city": "Centurion",
+        "country": "South Africa"
+      },
+      "broadcasters": [
+        {
+          "channel": "SuperSport",
+          "region": "South Africa",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/supersport.svg"
+        },
+        {
+          "channel": "Sports18",
+          "region": "India",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sports18.svg"
+        },
+        {
+          "channel": "JioCinema",
+          "region": "India",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/jiocinema.svg"
+        },
+        {
+          "channel": "Sky Sports Cricket",
+          "region": "United Kingdom",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 171850,
+      "category": "Domestic",
+      "series": "CSA Four-Day Series Division One 2026-27",
+      "match_desc": "18th Match, Day 4",
+      "match_format": "TEST",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "SUN, DEC 06 2026",
+        "time_utc": "2026-12-06 08:00 UTC",
+        "timestamp_millis": 1796544000000
+      },
+      "teams": {
+        "team1": {
+          "id": 281,
+          "name": "Knights",
+          "short_name": "KNG"
+        },
+        "team2": {
+          "id": 155,
+          "name": "Warriors",
+          "short_name": "WAR"
+        }
+      },
+      "venue": {
+        "ground": "Mangaung Oval",
+        "city": "Bloemfontein",
         "country": "South Africa"
       },
       "broadcasters": [
@@ -2687,6 +2625,56 @@
       ]
     },
     {
+      "match_id": 171360,
+      "category": "Domestic",
+      "series": "Plunket Shield 2026-27",
+      "match_desc": "9th Match, Day 1",
+      "match_format": "TEST",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "MON, DEC 07 2026",
+        "time_utc": "2026-12-06 21:30 UTC",
+        "timestamp_millis": 1796592600000
+      },
+      "teams": {
+        "team1": {
+          "id": 313,
+          "name": "Central Districts",
+          "short_name": "CD"
+        },
+        "team2": {
+          "id": 105,
+          "name": "Otago",
+          "short_name": "OTG"
+        }
+      },
+      "venue": {
+        "ground": "McLean Park",
+        "city": "Napier",
+        "country": "New Zealand"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
       "match_id": 171357,
       "category": "Domestic",
       "series": "Plunket Shield 2026-27",
@@ -2763,56 +2751,6 @@
       "venue": {
         "ground": "Eden Park Outer Oval",
         "city": "Auckland",
-        "country": "New Zealand"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 171360,
-      "category": "Domestic",
-      "series": "Plunket Shield 2026-27",
-      "match_desc": "9th Match, Day 1",
-      "match_format": "TEST",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "MON, DEC 07 2026",
-        "time_utc": "2026-12-06 21:30 UTC",
-        "timestamp_millis": 1796592600000
-      },
-      "teams": {
-        "team1": {
-          "id": 313,
-          "name": "Central Districts",
-          "short_name": "CD"
-        },
-        "team2": {
-          "id": 105,
-          "name": "Otago",
-          "short_name": "OTG"
-        }
-      },
-      "venue": {
-        "ground": "McLean Park",
-        "city": "Napier",
         "country": "New Zealand"
       },
       "broadcasters": [
@@ -3037,6 +2975,56 @@
       ]
     },
     {
+      "match_id": 171360,
+      "category": "Domestic",
+      "series": "Plunket Shield 2026-27",
+      "match_desc": "9th Match, Day 2",
+      "match_format": "TEST",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "TUE, DEC 08 2026",
+        "time_utc": "2026-12-07 21:30 UTC",
+        "timestamp_millis": 1796679000000
+      },
+      "teams": {
+        "team1": {
+          "id": 313,
+          "name": "Central Districts",
+          "short_name": "CD"
+        },
+        "team2": {
+          "id": 105,
+          "name": "Otago",
+          "short_name": "OTG"
+        }
+      },
+      "venue": {
+        "ground": "McLean Park",
+        "city": "Napier",
+        "country": "New Zealand"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
       "match_id": 171357,
       "category": "Domestic",
       "series": "Plunket Shield 2026-27",
@@ -3113,56 +3101,6 @@
       "venue": {
         "ground": "Eden Park Outer Oval",
         "city": "Auckland",
-        "country": "New Zealand"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 171360,
-      "category": "Domestic",
-      "series": "Plunket Shield 2026-27",
-      "match_desc": "9th Match, Day 2",
-      "match_format": "TEST",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "TUE, DEC 08 2026",
-        "time_utc": "2026-12-07 21:30 UTC",
-        "timestamp_millis": 1796679000000
-      },
-      "teams": {
-        "team1": {
-          "id": 313,
-          "name": "Central Districts",
-          "short_name": "CD"
-        },
-        "team2": {
-          "id": 105,
-          "name": "Otago",
-          "short_name": "OTG"
-        }
-      },
-      "venue": {
-        "ground": "McLean Park",
-        "city": "Napier",
         "country": "New Zealand"
       },
       "broadcasters": [
@@ -3387,6 +3325,56 @@
       ]
     },
     {
+      "match_id": 171357,
+      "category": "Domestic",
+      "series": "Plunket Shield 2026-27",
+      "match_desc": "8th Match, Day 3",
+      "match_format": "TEST",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "WED, DEC 09 2026",
+        "time_utc": "2026-12-08 21:30 UTC",
+        "timestamp_millis": 1796765400000
+      },
+      "teams": {
+        "team1": {
+          "id": 294,
+          "name": "Northern Districts",
+          "short_name": "ND"
+        },
+        "team2": {
+          "id": 312,
+          "name": "Canterbury",
+          "short_name": "CNTBRY"
+        }
+      },
+      "venue": {
+        "ground": "Seddon Park",
+        "city": "Hamilton",
+        "country": "New Zealand"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
       "match_id": 171351,
       "category": "Domestic",
       "series": "Plunket Shield 2026-27",
@@ -3463,56 +3451,6 @@
       "venue": {
         "ground": "McLean Park",
         "city": "Napier",
-        "country": "New Zealand"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 171357,
-      "category": "Domestic",
-      "series": "Plunket Shield 2026-27",
-      "match_desc": "8th Match, Day 3",
-      "match_format": "TEST",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "WED, DEC 09 2026",
-        "time_utc": "2026-12-08 21:30 UTC",
-        "timestamp_millis": 1796765400000
-      },
-      "teams": {
-        "team1": {
-          "id": 294,
-          "name": "Northern Districts",
-          "short_name": "ND"
-        },
-        "team2": {
-          "id": 312,
-          "name": "Canterbury",
-          "short_name": "CNTBRY"
-        }
-      },
-      "venue": {
-        "ground": "Seddon Park",
-        "city": "Hamilton",
         "country": "New Zealand"
       },
       "broadcasters": [
@@ -3849,6 +3787,56 @@
       ]
     },
     {
+      "match_id": 171360,
+      "category": "Domestic",
+      "series": "Plunket Shield 2026-27",
+      "match_desc": "9th Match, Day 4",
+      "match_format": "TEST",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "THU, DEC 10 2026",
+        "time_utc": "2026-12-09 21:30 UTC",
+        "timestamp_millis": 1796851800000
+      },
+      "teams": {
+        "team1": {
+          "id": 313,
+          "name": "Central Districts",
+          "short_name": "CD"
+        },
+        "team2": {
+          "id": 105,
+          "name": "Otago",
+          "short_name": "OTG"
+        }
+      },
+      "venue": {
+        "ground": "McLean Park",
+        "city": "Napier",
+        "country": "New Zealand"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
       "match_id": 171357,
       "category": "Domestic",
       "series": "Plunket Shield 2026-27",
@@ -3925,56 +3913,6 @@
       "venue": {
         "ground": "Eden Park Outer Oval",
         "city": "Auckland",
-        "country": "New Zealand"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 171360,
-      "category": "Domestic",
-      "series": "Plunket Shield 2026-27",
-      "match_desc": "9th Match, Day 4",
-      "match_format": "TEST",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "THU, DEC 10 2026",
-        "time_utc": "2026-12-09 21:30 UTC",
-        "timestamp_millis": 1796851800000
-      },
-      "teams": {
-        "team1": {
-          "id": 313,
-          "name": "Central Districts",
-          "short_name": "CD"
-        },
-        "team2": {
-          "id": 105,
-          "name": "Otago",
-          "short_name": "OTG"
-        }
-      },
-      "venue": {
-        "ground": "McLean Park",
-        "city": "Napier",
         "country": "New Zealand"
       },
       "broadcasters": [
