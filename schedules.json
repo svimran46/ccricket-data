@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Cricket Match Schedules & Broadcasters",
-    "last_updated_utc": "2026-12-06T23:39:58.249643+00:00",
+    "last_updated_utc": "2026-12-07T04:45:34.951092+00:00",
     "total_matches": 86,
     "categories": [
       "International",
@@ -471,10 +471,10 @@
       ]
     },
     {
-      "match_id": 178283,
+      "match_id": 178280,
       "category": "International",
       "series": "ICC Cricket World Cup Qualifier Play-off 2026",
-      "match_desc": "10th Match",
+      "match_desc": "9th Match",
       "match_format": "ODI",
       "status": "Scheduled",
       "schedule": {
@@ -484,19 +484,19 @@
       },
       "teams": {
         "team1": {
-          "id": 303,
-          "name": "Jersey",
-          "short_name": "JER"
+          "id": 26,
+          "name": "Canada",
+          "short_name": "CAN"
         },
         "team2": {
-          "id": 44,
-          "name": "Uganda",
-          "short_name": "UGA"
+          "id": 527,
+          "name": "Italy",
+          "short_name": "ITA"
         }
       },
       "venue": {
-        "ground": "Mulpani Cricket Ground",
-        "city": "Kathmandu",
+        "ground": "Tribhuvan University International Cricket Ground",
+        "city": "Kirtipur",
         "country": "Nepal"
       },
       "broadcasters": [
@@ -545,10 +545,10 @@
       ]
     },
     {
-      "match_id": 178280,
+      "match_id": 178283,
       "category": "International",
       "series": "ICC Cricket World Cup Qualifier Play-off 2026",
-      "match_desc": "9th Match",
+      "match_desc": "10th Match",
       "match_format": "ODI",
       "status": "Scheduled",
       "schedule": {
@@ -558,19 +558,19 @@
       },
       "teams": {
         "team1": {
-          "id": 26,
-          "name": "Canada",
-          "short_name": "CAN"
+          "id": 303,
+          "name": "Jersey",
+          "short_name": "JER"
         },
         "team2": {
-          "id": 527,
-          "name": "Italy",
-          "short_name": "ITA"
+          "id": 44,
+          "name": "Uganda",
+          "short_name": "UGA"
         }
       },
       "venue": {
-        "ground": "Tribhuvan University International Cricket Ground",
-        "city": "Kirtipur",
+        "ground": "Mulpani Cricket Ground",
+        "city": "Kathmandu",
         "country": "Nepal"
       },
       "broadcasters": [
@@ -2841,6 +2841,56 @@
       ]
     },
     {
+      "match_id": 171351,
+      "category": "Domestic",
+      "series": "Plunket Shield 2026-27",
+      "match_desc": "7th Match, Day 3",
+      "match_format": "TEST",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "WED, DEC 09 2026",
+        "time_utc": "2026-12-08 21:30 UTC",
+        "timestamp_millis": 1796765400000
+      },
+      "teams": {
+        "team1": {
+          "id": 186,
+          "name": "Auckland",
+          "short_name": "AKL"
+        },
+        "team2": {
+          "id": 314,
+          "name": "Wellington",
+          "short_name": "WEL"
+        }
+      },
+      "venue": {
+        "ground": "Eden Park Outer Oval",
+        "city": "Auckland",
+        "country": "New Zealand"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
       "match_id": 171360,
       "category": "Domestic",
       "series": "Plunket Shield 2026-27",
@@ -2917,56 +2967,6 @@
       "venue": {
         "ground": "Seddon Park",
         "city": "Hamilton",
-        "country": "New Zealand"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 171351,
-      "category": "Domestic",
-      "series": "Plunket Shield 2026-27",
-      "match_desc": "7th Match, Day 3",
-      "match_format": "TEST",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "WED, DEC 09 2026",
-        "time_utc": "2026-12-08 21:30 UTC",
-        "timestamp_millis": 1796765400000
-      },
-      "teams": {
-        "team1": {
-          "id": 186,
-          "name": "Auckland",
-          "short_name": "AKL"
-        },
-        "team2": {
-          "id": 314,
-          "name": "Wellington",
-          "short_name": "WEL"
-        }
-      },
-      "venue": {
-        "ground": "Eden Park Outer Oval",
-        "city": "Auckland",
         "country": "New Zealand"
       },
       "broadcasters": [
@@ -4187,10 +4187,10 @@
       ]
     },
     {
-      "match_id": 172100,
+      "match_id": 172091,
       "category": "Domestic",
       "series": "CSA Three-Day Series Division Two 2026-27",
-      "match_desc": "11th Match, Day 2",
+      "match_desc": "10th Match, Day 2",
       "match_format": "TEST",
       "status": "Scheduled",
       "schedule": {
@@ -4200,19 +4200,19 @@
       },
       "teams": {
         "team1": {
-          "id": 1766,
-          "name": "KwaZulu-Natal Inland Tuskers",
-          "short_name": "KZNIN"
+          "id": 1768,
+          "name": "South Western Districts",
+          "short_name": "SWD"
         },
         "team2": {
-          "id": 903,
-          "name": "Mpumalanga Rhinos",
-          "short_name": "MPR"
+          "id": 923,
+          "name": "Northern Cape",
+          "short_name": "NCAPE"
         }
       },
       "venue": {
-        "ground": "City Oval",
-        "city": "Pietermaritzburg",
+        "ground": "Recreation Ground",
+        "city": "Oudtshoorn",
         "country": "South Africa"
       },
       "broadcasters": [
@@ -4249,10 +4249,10 @@
       ]
     },
     {
-      "match_id": 172091,
+      "match_id": 172100,
       "category": "Domestic",
       "series": "CSA Three-Day Series Division Two 2026-27",
-      "match_desc": "10th Match, Day 2",
+      "match_desc": "11th Match, Day 2",
       "match_format": "TEST",
       "status": "Scheduled",
       "schedule": {
@@ -4262,19 +4262,19 @@
       },
       "teams": {
         "team1": {
-          "id": 1768,
-          "name": "South Western Districts",
-          "short_name": "SWD"
+          "id": 1766,
+          "name": "KwaZulu-Natal Inland Tuskers",
+          "short_name": "KZNIN"
         },
         "team2": {
-          "id": 923,
-          "name": "Northern Cape",
-          "short_name": "NCAPE"
+          "id": 903,
+          "name": "Mpumalanga Rhinos",
+          "short_name": "MPR"
         }
       },
       "venue": {
-        "ground": "Recreation Ground",
-        "city": "Oudtshoorn",
+        "ground": "City Oval",
+        "city": "Pietermaritzburg",
         "country": "South Africa"
       },
       "broadcasters": [
