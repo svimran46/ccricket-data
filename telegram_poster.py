@@ -247,59 +247,79 @@ def send_discord_webhook(payload, retries=3):
         return False
     return False
 
-def post_match_to_discord(match):
-    sport = (match.get("sport") or "").lower().strip()
-    meta = SPORT_META.get(sport, {"emoji": "🏆", "title": "Sports Live", "tags": ""})
-
-    event_name = match.get("eventName")
+def _discord_match_line(match):
+    """One line of the combined card: kick-off time (in each viewer's own timezone) + linked match name."""
     home = match.get("homeTeam") or ""
     away = match.get("awayTeam") or ""
-    if not event_name:
-        event_name = f"{home} vs {away}".strip() if (home and away) else "Live Match"
-
+    name = match.get("eventName") or (f"{home} vs {away}" if (home and away) else "Live Match")
+    name = name.replace("[", "(").replace("]", ")")  # keep the markdown link intact
     watch_url = get_watch_url(match)
-    category_url = meta.get("category_url", f"{SITE_URL}/sports")
-
     match_date = match.get("matchDate") or ""
     start_time = match.get("startTime") or ""
-
-    description = f"🏆 **Category:** [{meta['title']}]({category_url})\n"
-    fields = []
     try:
         kickoff = datetime.strptime(f"{match_date} {start_time}", "%Y-%m-%d %H:%M").replace(tzinfo=SOURCE_TZ)
         unix = int(kickoff.timestamp())
         # Discord renders <t:...> in every viewer's OWN local time automatically
-        description += f"🕒 **Your local time:** <t:{unix}:F> (<t:{unix}:R>)\n"
-        for flag, label, tz in DISPLAY_TIMEZONES:
-            local = kickoff.astimezone(ZoneInfo(tz))
-            fields.append({
-                "name": f"{flag} {label}",
-                "value": f"**{format_local_time(local)}**",
-                "inline": True,
-            })
+        return unix, f"**<t:{unix}:t>** <t:{unix}:R> · [{name}]({watch_url})"
     except (ValueError, TypeError):
-        if start_time:
-            description += f"⏰ **Time:** {f'{match_date} {start_time}'.strip()}\n"
+        when = f"{match_date} {start_time}".strip() or "Time TBA"
+        return float("inf"), f"⏰ {when} · [{name}]({watch_url})"
 
-    description += f"\n▶️ **[Click Here to Stream Live in HD]({watch_url})**"
+DISCORD_CARD_CHARS = 3900  # embed description limit is 4096; keep headroom
 
-    embed = {
-        "title": f"{meta['emoji']} {event_name}"[:256],
-        "url": watch_url,
-        "description": description[:4096],
-        "color": DISCORD_COLORS.get(sport, 0xFACC15),
-        "fields": fields,
-        "footer": {"text": "SportzfyPlay • Free Live Sports"},
-    }
-    poster = match.get("poster")
-    if poster and str(poster).startswith("http"):
-        embed["image"] = {"url": poster}
+def post_matches_to_discord(items):
+    """Post new matches as combined list cards (one card per sport, split only if it gets too long).
 
-    return send_discord_webhook({
-        "username": "SportzfyPlay",
-        "embeds": [embed],
-        "allowed_mentions": {"parse": []},  # never ping @everyone/@here by accident
-    })
+    items: list of (history_key, match). Returns (posted_keys, failed_keys).
+    """
+    by_sport = {}
+    for key, match in items:
+        sport = (match.get("sport") or "").lower().strip()
+        sport = "football" if sport == "soccer" else sport
+        sort_key, line = _discord_match_line(match)
+        by_sport.setdefault(sport, []).append((sort_key, line, key))
+
+    posted_keys, failed_keys = [], []
+    for sport, rows in by_sport.items():
+        rows.sort(key=lambda r: r[0])
+        meta = SPORT_META.get(sport, {"emoji": "🏆", "title": "Sports Live"})
+        category_url = meta.get("category_url", f"{SITE_URL}/sports")
+
+        # Split into cards that fit Discord's embed description limit
+        chunks, current, size = [], [], 0
+        for _, line, key in rows:
+            if current and size + len(line) + 1 > DISCORD_CARD_CHARS:
+                chunks.append(current)
+                current, size = [], 0
+            current.append((line, key))
+            size += len(line) + 1
+        if current:
+            chunks.append(current)
+
+        for i, chunk in enumerate(chunks, 1):
+            count = len(rows)
+            title = f"{meta['emoji']} {meta['title']}: {count} new match{'es' if count != 1 else ''}"
+            if len(chunks) > 1:
+                title += f" ({i}/{len(chunks)})"
+            description = "\n".join(line for line, _ in chunk)
+            description += f"\n\n▶️ **[All {meta['title']} streams in HD]({category_url})**"
+            embed = {
+                "title": title[:256],
+                "url": category_url,
+                "description": description[:4096],
+                "color": DISCORD_COLORS.get(sport, 0xFACC15),
+                "footer": {"text": "SportzfyPlay • Free Live Sports • times shown in your local time"},
+            }
+            ok = send_discord_webhook({
+                "username": "SportzfyPlay",
+                "embeds": [embed],
+                "allowed_mentions": {"parse": []},  # never ping @everyone/@here by accident
+            })
+            keys = [key for _, key in chunk]
+            (posted_keys if ok else failed_keys).extend(keys)
+            print(f"{'✅' if ok else '❌'} [Discord] {sport} card {i}/{len(chunks)} with {len(chunk)} matches")
+            time.sleep(1)
+    return posted_keys, failed_keys
 
 ASTRO_PROPS_RE = re.compile(r'<astro-island\b[^>]*?\bprops="([^"]*)"', re.S)
 
@@ -375,6 +395,7 @@ def main():
 
     new_posts = 0
     errors = 0
+    discord_queue = []
     discord_enabled = DISCORD_WEBHOOK_URL.startswith("https://")
     print(f"💬 Discord posting: {'ENABLED' if discord_enabled else 'disabled (DISCORD_WEBHOOK_URL not set)'}")
 
@@ -413,15 +434,15 @@ def main():
 
         discord_key = f"discord:{key}"
         if discord_enabled and (FORCE_REPOST or discord_key not in posted):
-            print(f"🚀 [Discord] Posting {sport.upper()} match: {match.get('eventName')} ({key})")
-            if post_match_to_discord(match):
-                posted.add(discord_key)
-                new_posts += 1
-                print(f"✅ [Discord] Posted {key}")
-                time.sleep(1)
-            else:
-                errors += 1
-                print(f"❌ [Discord] Failed {key}")
+            discord_queue.append((discord_key, match))
+
+    # Discord: all new matches go out together as one combined card per sport
+    if discord_queue:
+        print(f"🚀 [Discord] Posting {len(discord_queue)} new matches as combined card(s)")
+        sent, failed = post_matches_to_discord(discord_queue)
+        posted.update(sent)
+        new_posts += len(sent)
+        errors += len(failed)
 
     print(f"Finished. Posted {new_posts} new messages. Errors: {errors}")
     save_posted(posted)
