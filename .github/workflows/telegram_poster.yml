@@ -1,4 +1,4 @@
-name: Auto Post Football & Cricket to Telegram
+name: Auto Post Football & Cricket to Discord
 
 on:
   schedule:
@@ -37,8 +37,9 @@ jobs:
       - name: Install dependencies
         run: pip install requests tzdata
 
-      - name: Run Telegram Match Poster
+      - name: Run Match Poster (Discord)
         env:
+          TELEGRAM_ENABLED: 'false'  # Telegram channel is blocked; set to 'true' to post there again
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL || secrets.DISCORD_WEEBHOOK_URL }}

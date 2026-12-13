@@ -10,6 +10,8 @@ from zoneinfo import ZoneInfo
 BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN")
 CHANNEL_ID = os.getenv("TELEGRAM_CHANNEL_ID", "@sportzfyplay")
 HISTORY_FILE = "posted_matches.json"
+# Telegram posting is OFF unless TELEGRAM_ENABLED=true (the channel is currently blocked by Telegram).
+TELEGRAM_ENABLED = os.getenv("TELEGRAM_ENABLED", "false").strip().lower() in ("true", "1", "yes")
 SITE_URL = os.getenv("SITE_URL", "https://sportzfylive.com").rstrip("/")
 
 # Timezone that the site uses for matchDate/startTime.
@@ -366,15 +368,16 @@ def fetch_page_matches(url):
     return matches
 
 def main():
-    if not BOT_TOKEN:
-        raise SystemExit("❌ ERROR: TELEGRAM_BOT_TOKEN secret is not set in GitHub repository secrets!")
-    if not CHANNEL_ID:
-        raise SystemExit("❌ ERROR: TELEGRAM_CHANNEL_ID secret is not set in GitHub repository secrets!")
-
-    if not verify_bot():
-        raise SystemExit("❌ ERROR: Could not connect to Telegram bot! Check your TELEGRAM_BOT_TOKEN in GitHub secrets.")
-
-    print(f"🎯 Target channel: {get_clean_channel()}")
+    if TELEGRAM_ENABLED:
+        if not BOT_TOKEN:
+            raise SystemExit("❌ ERROR: TELEGRAM_BOT_TOKEN secret is not set in GitHub repository secrets!")
+        if not CHANNEL_ID:
+            raise SystemExit("❌ ERROR: TELEGRAM_CHANNEL_ID secret is not set in GitHub repository secrets!")
+        if not verify_bot():
+            raise SystemExit("❌ ERROR: Could not connect to Telegram bot! Check your TELEGRAM_BOT_TOKEN in GitHub secrets.")
+        print(f"🎯 Target channel: {get_clean_channel()}")
+    else:
+        print("📴 Telegram posting: disabled (set TELEGRAM_ENABLED=true to turn it back on)")
     posted = load_posted()
     print(f"Currently remembered matches: {len(posted)}")
 
@@ -398,6 +401,8 @@ def main():
     discord_queue = []
     discord_enabled = DISCORD_WEBHOOK_URL.startswith("https://")
     print(f"💬 Discord posting: {'ENABLED' if discord_enabled else 'disabled (DISCORD_WEBHOOK_URL not set)'}")
+    if not TELEGRAM_ENABLED and not discord_enabled:
+        raise SystemExit("❌ ERROR: Telegram is disabled and DISCORD_WEBHOOK_URL is not set - nowhere to post.")
 
     FORCE_REPOST = os.getenv("FORCE_REPOST", "false").lower() in ("true", "1", "yes")
     TARGET_MATCH = os.getenv("TARGET_MATCH", "").strip()
@@ -421,7 +426,7 @@ def main():
                 continue
 
         # History keys: plain slug = Telegram (kept for backward compatibility), "discord:<slug>" = Discord
-        if FORCE_REPOST or key not in posted:
+        if TELEGRAM_ENABLED and (FORCE_REPOST or key not in posted):
             print(f"🚀 [Telegram] Posting {sport.upper()} match: {match.get('eventName')} ({key})")
             if post_match_to_telegram(match):
                 posted.add(key)
