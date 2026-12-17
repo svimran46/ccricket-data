@@ -1,8 +1,8 @@
 {
   "metadata": {
     "title": "Cricket Match Schedules & Broadcasters",
-    "last_updated_utc": "2026-12-17T17:30:29.486269+00:00",
-    "total_matches": 126,
+    "last_updated_utc": "2026-12-17T21:32:52.679810+00:00",
+    "total_matches": 124,
     "categories": [
       "International",
       "T20 Leagues",
@@ -100,56 +100,6 @@
         "ground": "The Wanderers Stadium",
         "city": "Johannesburg",
         "country": "South Africa"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 177931,
-      "category": "International",
-      "series": "Mali tour of Gambia, 2026",
-      "match_desc": "5th T20I",
-      "match_format": "T20",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "THU, DEC 17 2026",
-        "time_utc": "2026-12-17 13:00 UTC",
-        "timestamp_millis": 1797512400000
-      },
-      "teams": {
-        "team1": {
-          "id": 567,
-          "name": "Gambia",
-          "short_name": "GM"
-        },
-        "team2": {
-          "id": 1265,
-          "name": "Mali",
-          "short_name": "MALI"
-        }
-      },
-      "venue": {
-        "ground": "MRC Cricket Oval",
-        "city": "Serrekunda",
-        "country": "Gambia"
       },
       "broadcasters": [
         {
@@ -335,10 +285,10 @@
       ]
     },
     {
-      "match_id": 178360,
+      "match_id": 178367,
       "category": "International",
       "series": "ICC Cricket World Cup Qualifier Play-off 2026",
-      "match_desc": "23rd Match",
+      "match_desc": "24th Match",
       "match_format": "ODI",
       "status": "Scheduled",
       "schedule": {
@@ -348,19 +298,19 @@
       },
       "teams": {
         "team1": {
-          "id": 72,
-          "name": "Nepal",
-          "short_name": "NEP"
+          "id": 44,
+          "name": "Uganda",
+          "short_name": "UGA"
         },
         "team2": {
-          "id": 161,
-          "name": "Namibia",
-          "short_name": "NAM"
+          "id": 7,
+          "name": "United Arab Emirates",
+          "short_name": "UAE"
         }
       },
       "venue": {
-        "ground": "Tribhuvan University International Cricket Ground",
-        "city": "Kirtipur",
+        "ground": "Mulpani Cricket Ground",
+        "city": "Kathmandu",
         "country": "Nepal"
       },
       "broadcasters": [
@@ -409,10 +359,10 @@
       ]
     },
     {
-      "match_id": 178367,
+      "match_id": 178360,
       "category": "International",
       "series": "ICC Cricket World Cup Qualifier Play-off 2026",
-      "match_desc": "24th Match",
+      "match_desc": "23rd Match",
       "match_format": "ODI",
       "status": "Scheduled",
       "schedule": {
@@ -422,19 +372,19 @@
       },
       "teams": {
         "team1": {
-          "id": 44,
-          "name": "Uganda",
-          "short_name": "UGA"
+          "id": 72,
+          "name": "Nepal",
+          "short_name": "NEP"
         },
         "team2": {
-          "id": 7,
-          "name": "United Arab Emirates",
-          "short_name": "UAE"
+          "id": 161,
+          "name": "Namibia",
+          "short_name": "NAM"
         }
       },
       "venue": {
-        "ground": "Mulpani Cricket Ground",
-        "city": "Kathmandu",
+        "ground": "Tribhuvan University International Cricket Ground",
+        "city": "Kirtipur",
         "country": "Nepal"
       },
       "broadcasters": [
@@ -1163,10 +1113,10 @@
       ]
     },
     {
-      "match_id": 178373,
+      "match_id": 178377,
       "category": "International",
       "series": "ICC Cricket World Cup Qualifier Play-off 2026",
-      "match_desc": "25th Match",
+      "match_desc": "26th Match",
       "match_format": "ODI",
       "status": "Scheduled",
       "schedule": {
@@ -1176,19 +1126,19 @@
       },
       "teams": {
         "team1": {
-          "id": 161,
-          "name": "Namibia",
-          "short_name": "NAM"
+          "id": 527,
+          "name": "Italy",
+          "short_name": "ITA"
         },
         "team2": {
-          "id": 7,
-          "name": "United Arab Emirates",
-          "short_name": "UAE"
+          "id": 303,
+          "name": "Jersey",
+          "short_name": "JER"
         }
       },
       "venue": {
-        "ground": "Tribhuvan University International Cricket Ground",
-        "city": "Kirtipur",
+        "ground": "Mulpani Cricket Ground",
+        "city": "Kathmandu",
         "country": "Nepal"
       },
       "broadcasters": [
@@ -1237,10 +1187,10 @@
       ]
     },
     {
-      "match_id": 178377,
+      "match_id": 178373,
       "category": "International",
       "series": "ICC Cricket World Cup Qualifier Play-off 2026",
-      "match_desc": "26th Match",
+      "match_desc": "25th Match",
       "match_format": "ODI",
       "status": "Scheduled",
       "schedule": {
@@ -1250,19 +1200,19 @@
       },
       "teams": {
         "team1": {
-          "id": 527,
-          "name": "Italy",
-          "short_name": "ITA"
+          "id": 161,
+          "name": "Namibia",
+          "short_name": "NAM"
         },
         "team2": {
-          "id": 303,
-          "name": "Jersey",
-          "short_name": "JER"
+          "id": 7,
+          "name": "United Arab Emirates",
+          "short_name": "UAE"
         }
       },
       "venue": {
-        "ground": "Mulpani Cricket Ground",
-        "city": "Kathmandu",
+        "ground": "Tribhuvan University International Cricket Ground",
+        "city": "Kirtipur",
         "country": "Nepal"
       },
       "broadcasters": [
@@ -1523,10 +1473,10 @@
       ]
     },
     {
-      "match_id": 178391,
+      "match_id": 178387,
       "category": "International",
       "series": "ICC Cricket World Cup Qualifier Play-off 2026",
-      "match_desc": "28th Match",
+      "match_desc": "27th Match",
       "match_format": "ODI",
       "status": "Scheduled",
       "schedule": {
@@ -1536,19 +1486,19 @@
       },
       "teams": {
         "team1": {
-          "id": 26,
-          "name": "Canada",
-          "short_name": "CAN"
+          "id": 72,
+          "name": "Nepal",
+          "short_name": "NEP"
         },
         "team2": {
-          "id": 44,
-          "name": "Uganda",
-          "short_name": "UGA"
+          "id": 298,
+          "name": "Kuwait",
+          "short_name": "KUW"
         }
       },
       "venue": {
-        "ground": "Mulpani Cricket Ground",
-        "city": "Kathmandu",
+        "ground": "Tribhuvan University International Cricket Ground",
+        "city": "Kirtipur",
         "country": "Nepal"
       },
       "broadcasters": [
@@ -1597,10 +1547,10 @@
       ]
     },
     {
-      "match_id": 178387,
+      "match_id": 178391,
       "category": "International",
       "series": "ICC Cricket World Cup Qualifier Play-off 2026",
-      "match_desc": "27th Match",
+      "match_desc": "28th Match",
       "match_format": "ODI",
       "status": "Scheduled",
       "schedule": {
@@ -1610,19 +1560,19 @@
       },
       "teams": {
         "team1": {
-          "id": 72,
-          "name": "Nepal",
-          "short_name": "NEP"
+          "id": 26,
+          "name": "Canada",
+          "short_name": "CAN"
         },
         "team2": {
-          "id": 298,
-          "name": "Kuwait",
-          "short_name": "KUW"
+          "id": 44,
+          "name": "Uganda",
+          "short_name": "UGA"
         }
       },
       "venue": {
-        "ground": "Tribhuvan University International Cricket Ground",
-        "city": "Kirtipur",
+        "ground": "Mulpani Cricket Ground",
+        "city": "Kathmandu",
         "country": "Nepal"
       },
       "broadcasters": [
@@ -1698,56 +1648,6 @@
         "ground": "The Wanderers Stadium",
         "city": "Johannesburg",
         "country": "South Africa"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 175463,
-      "category": "T20 Leagues",
-      "series": "International League T20 2026",
-      "match_desc": "Eliminator",
-      "match_format": "T20",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "THU, DEC 17 2026",
-        "time_utc": "2026-12-17 14:30 UTC",
-        "timestamp_millis": 1797517800000
-      },
-      "teams": {
-        "team1": {
-          "id": 1307,
-          "name": "MI Emirates",
-          "short_name": "MIE"
-        },
-        "team2": {
-          "id": 1298,
-          "name": "Dubai Capitals",
-          "short_name": "DCP"
-        }
-      },
-      "venue": {
-        "ground": "Dubai International Cricket Stadium",
-        "city": "Dubai",
-        "country": "United Arab Emirates"
       },
       "broadcasters": [
         {
@@ -1851,9 +1751,9 @@
           "short_name": "GG"
         },
         "team2": {
-          "id": 106,
-          "name": "TBC",
-          "short_name": "TBC"
+          "id": 1298,
+          "name": "Dubai Capitals",
+          "short_name": "DCP"
         }
       },
       "venue": {
@@ -2143,6 +2043,68 @@
       ]
     },
     {
+      "match_id": 167490,
+      "category": "T20 Leagues",
+      "series": "Big Bash League 2026-27",
+      "match_desc": "9th Match",
+      "match_format": "T20",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "TUE, DEC 22 2026",
+        "time_utc": "2026-12-22 08:15 UTC",
+        "timestamp_millis": 1797927300000
+      },
+      "teams": {
+        "team1": {
+          "id": 198,
+          "name": "Sydney Sixers",
+          "short_name": "SYS"
+        },
+        "team2": {
+          "id": 195,
+          "name": "Melbourne Renegades",
+          "short_name": "MLR"
+        }
+      },
+      "venue": {
+        "ground": "Sydney Cricket Ground",
+        "city": "Sydney",
+        "country": "Australia"
+      },
+      "broadcasters": [
+        {
+          "channel": "Seven Network",
+          "region": "Australia",
+          "type": "Free-to-Air TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/channel7.svg"
+        },
+        {
+          "channel": "Fox Cricket",
+          "region": "Australia",
+          "type": "Subscription TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
+        },
+        {
+          "channel": "Star Sports",
+          "region": "India",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
+        },
+        {
+          "channel": "Sky Sports Cricket",
+          "region": "United Kingdom",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
       "match_id": 171367,
       "category": "Domestic",
       "series": "Plunket Shield 2026-27",
@@ -2188,130 +2150,6 @@
           "channel": "Willow TV",
           "region": "USA & North America",
           "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 171897,
-      "category": "Domestic",
-      "series": "CSA Four-Day Series Division One 2026-27",
-      "match_desc": "25th Match, Day 1",
-      "match_format": "TEST",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "THU, DEC 17 2026",
-        "time_utc": "2026-12-17 08:00 UTC",
-        "timestamp_millis": 1797494400000
-      },
-      "teams": {
-        "team1": {
-          "id": 922,
-          "name": "North West - Eastvaal Renault Dragons",
-          "short_name": "NWEST"
-        },
-        "team2": {
-          "id": 281,
-          "name": "Knights",
-          "short_name": "KNG"
-        }
-      },
-      "venue": {
-        "ground": "Senwes Park",
-        "city": "Potchefstroom",
-        "country": "South Africa"
-      },
-      "broadcasters": [
-        {
-          "channel": "SuperSport",
-          "region": "South Africa",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/supersport.svg"
-        },
-        {
-          "channel": "Sports18",
-          "region": "India",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sports18.svg"
-        },
-        {
-          "channel": "JioCinema",
-          "region": "India",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/jiocinema.svg"
-        },
-        {
-          "channel": "Sky Sports Cricket",
-          "region": "United Kingdom",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 171877,
-      "category": "Domestic",
-      "series": "CSA Four-Day Series Division One 2026-27",
-      "match_desc": "22nd Match, Day 1",
-      "match_format": "TEST",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "THU, DEC 17 2026",
-        "time_utc": "2026-12-17 08:00 UTC",
-        "timestamp_millis": 1797494400000
-      },
-      "teams": {
-        "team1": {
-          "id": 1759,
-          "name": "Boland",
-          "short_name": "BOL"
-        },
-        "team2": {
-          "id": 157,
-          "name": "Lions",
-          "short_name": "LIONS"
-        }
-      },
-      "venue": {
-        "ground": "Boland Park",
-        "city": "Paarl",
-        "country": "South Africa"
-      },
-      "broadcasters": [
-        {
-          "channel": "SuperSport",
-          "region": "South Africa",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/supersport.svg"
-        },
-        {
-          "channel": "Sports18",
-          "region": "India",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sports18.svg"
-        },
-        {
-          "channel": "JioCinema",
-          "region": "India",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/jiocinema.svg"
-        },
-        {
-          "channel": "Sky Sports Cricket",
-          "region": "United Kingdom",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA",
-          "type": "TV",
           "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
         }
       ]
@@ -2441,10 +2279,10 @@
       ]
     },
     {
-      "match_id": 172137,
+      "match_id": 171897,
       "category": "Domestic",
-      "series": "CSA Three-Day Series Division Two 2026-27",
-      "match_desc": "15th Match, Day 1",
+      "series": "CSA Four-Day Series Division One 2026-27",
+      "match_desc": "25th Match, Day 1",
       "match_format": "TEST",
       "status": "Scheduled",
       "schedule": {
@@ -2454,19 +2292,19 @@
       },
       "teams": {
         "team1": {
-          "id": 903,
-          "name": "Mpumalanga Rhinos",
-          "short_name": "MPR"
+          "id": 922,
+          "name": "North West - Eastvaal Renault Dragons",
+          "short_name": "NWEST"
         },
         "team2": {
-          "id": 912,
-          "name": "Limpopo",
-          "short_name": "LIMPO"
+          "id": 281,
+          "name": "Knights",
+          "short_name": "KNG"
         }
       },
       "venue": {
-        "ground": "Uplands College, White River",
-        "city": "Mpumalanga",
+        "ground": "Senwes Park",
+        "city": "Potchefstroom",
         "country": "South Africa"
       },
       "broadcasters": [
@@ -2503,10 +2341,10 @@
       ]
     },
     {
-      "match_id": 172120,
+      "match_id": 171877,
       "category": "Domestic",
-      "series": "CSA Three-Day Series Division Two 2026-27",
-      "match_desc": "13th Match, Day 1",
+      "series": "CSA Four-Day Series Division One 2026-27",
+      "match_desc": "22nd Match, Day 1",
       "match_format": "TEST",
       "status": "Scheduled",
       "schedule": {
@@ -2516,19 +2354,19 @@
       },
       "teams": {
         "team1": {
-          "id": 1775,
-          "name": "Border",
-          "short_name": "BOR"
+          "id": 1759,
+          "name": "Boland",
+          "short_name": "BOL"
         },
         "team2": {
-          "id": 933,
-          "name": "Eastern Storm",
-          "short_name": "ESTORM"
+          "id": 157,
+          "name": "Lions",
+          "short_name": "LIONS"
         }
       },
       "venue": {
-        "ground": "Buffalo Park",
-        "city": "East London",
+        "ground": "Boland Park",
+        "city": "Paarl",
         "country": "South Africa"
       },
       "broadcasters": [
@@ -2627,51 +2465,125 @@
       ]
     },
     {
-      "match_id": 179131,
+      "match_id": 172120,
       "category": "Domestic",
-      "series": "Indian Softball Cricket League 2026",
-      "match_desc": "89th Match, Super 16 (A1 V A3)",
-      "match_format": "T20",
+      "series": "CSA Three-Day Series Division Two 2026-27",
+      "match_desc": "13th Match, Day 1",
+      "match_format": "TEST",
       "status": "Scheduled",
       "schedule": {
         "date": "THU, DEC 17 2026",
-        "time_utc": "2026-12-17 15:30 UTC",
-        "timestamp_millis": 1797521400000
+        "time_utc": "2026-12-17 08:00 UTC",
+        "timestamp_millis": 1797494400000
       },
       "teams": {
         "team1": {
-          "id": 3837,
-          "name": "Kadhamba Kings Goa",
-          "short_name": "KKG"
+          "id": 1775,
+          "name": "Border",
+          "short_name": "BOR"
         },
         "team2": {
-          "id": 3877,
-          "name": "Rajasthani Yodhas",
-          "short_name": "RAJY"
+          "id": 933,
+          "name": "Eastern Storm",
+          "short_name": "ESTORM"
         }
       },
       "venue": {
-        "ground": "Acharya Stadium",
-        "city": "Bengaluru",
-        "country": "India"
+        "ground": "Buffalo Park",
+        "city": "East London",
+        "country": "South Africa"
       },
       "broadcasters": [
         {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+          "channel": "SuperSport",
+          "region": "South Africa",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/supersport.svg"
         },
         {
-          "channel": "FanCode",
-          "region": "Subcontinent",
+          "channel": "Sports18",
+          "region": "India",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sports18.svg"
+        },
+        {
+          "channel": "JioCinema",
+          "region": "India",
           "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/jiocinema.svg"
+        },
+        {
+          "channel": "Sky Sports Cricket",
+          "region": "United Kingdom",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
         },
         {
           "channel": "Willow TV",
-          "region": "USA & North America",
+          "region": "USA",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 172137,
+      "category": "Domestic",
+      "series": "CSA Three-Day Series Division Two 2026-27",
+      "match_desc": "15th Match, Day 1",
+      "match_format": "TEST",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "THU, DEC 17 2026",
+        "time_utc": "2026-12-17 08:00 UTC",
+        "timestamp_millis": 1797494400000
+      },
+      "teams": {
+        "team1": {
+          "id": 903,
+          "name": "Mpumalanga Rhinos",
+          "short_name": "MPR"
+        },
+        "team2": {
+          "id": 912,
+          "name": "Limpopo",
+          "short_name": "LIMPO"
+        }
+      },
+      "venue": {
+        "ground": "Uplands College, White River",
+        "city": "Mpumalanga",
+        "country": "South Africa"
+      },
+      "broadcasters": [
+        {
+          "channel": "SuperSport",
+          "region": "South Africa",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/supersport.svg"
+        },
+        {
+          "channel": "Sports18",
+          "region": "India",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sports18.svg"
+        },
+        {
+          "channel": "JioCinema",
+          "region": "India",
           "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/jiocinema.svg"
+        },
+        {
+          "channel": "Sky Sports Cricket",
+          "region": "United Kingdom",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA",
+          "type": "TV",
           "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
         }
       ]
@@ -3224,14 +3136,14 @@
       },
       "teams": {
         "team1": {
-          "id": 106,
-          "name": "TBC",
-          "short_name": "TBC"
+          "id": 3873,
+          "name": "Uttara Raptors",
+          "short_name": "UTR"
         },
         "team2": {
-          "id": 106,
-          "name": "TBC",
-          "short_name": "TBC"
+          "id": 3853,
+          "name": "Mumbai Royals",
+          "short_name": "MUMR"
         }
       },
       "venue": {
@@ -3411,7 +3323,7 @@
       ]
     },
     {
-      "match_id": 165861,
+      "match_id": 165851,
       "category": "Domestic",
       "series": "Vijay Hazare Trophy Elite 2026-27",
       "match_desc": "Group D",
@@ -3424,18 +3336,18 @@
       },
       "teams": {
         "team1": {
-          "id": 232,
-          "name": "Bengal",
-          "short_name": "BEN"
+          "id": 247,
+          "name": "Tripura",
+          "short_name": "TRI"
         },
         "team2": {
-          "id": 249,
-          "name": "Odisha",
-          "short_name": "ODSA"
+          "id": 244,
+          "name": "Kerala",
+          "short_name": "KER"
         }
       },
       "venue": {
-        "ground": "Taurian World School Ground",
+        "ground": "Usha Martin Ground",
         "city": "Ranchi",
         "country": "India"
       },
@@ -3511,6 +3423,56 @@
       ]
     },
     {
+      "match_id": 165861,
+      "category": "Domestic",
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "match_desc": "Group D",
+      "match_format": "ODI",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "SAT, DEC 19 2026",
+        "time_utc": "2026-12-19 03:15 UTC",
+        "timestamp_millis": 1797650100000
+      },
+      "teams": {
+        "team1": {
+          "id": 232,
+          "name": "Bengal",
+          "short_name": "BEN"
+        },
+        "team2": {
+          "id": 249,
+          "name": "Odisha",
+          "short_name": "ODSA"
+        }
+      },
+      "venue": {
+        "ground": "Taurian World School Ground",
+        "city": "Ranchi",
+        "country": "India"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
       "match_id": 165850,
       "category": "Domestic",
       "series": "Vijay Hazare Trophy Elite 2026-27",
@@ -3537,506 +3499,6 @@
       "venue": {
         "ground": "JSCA Oval Ground",
         "city": "Ranchi",
-        "country": "India"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 165851,
-      "category": "Domestic",
-      "series": "Vijay Hazare Trophy Elite 2026-27",
-      "match_desc": "Group D",
-      "match_format": "ODI",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "SAT, DEC 19 2026",
-        "time_utc": "2026-12-19 03:15 UTC",
-        "timestamp_millis": 1797650100000
-      },
-      "teams": {
-        "team1": {
-          "id": 247,
-          "name": "Tripura",
-          "short_name": "TRI"
-        },
-        "team2": {
-          "id": 244,
-          "name": "Kerala",
-          "short_name": "KER"
-        }
-      },
-      "venue": {
-        "ground": "Usha Martin Ground",
-        "city": "Ranchi",
-        "country": "India"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 165781,
-      "category": "Domestic",
-      "series": "Vijay Hazare Trophy Elite 2026-27",
-      "match_desc": "Group B",
-      "match_format": "ODI",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "SAT, DEC 19 2026",
-        "time_utc": "2026-12-19 03:30 UTC",
-        "timestamp_millis": 1797651000000
-      },
-      "teams": {
-        "team1": {
-          "id": 163,
-          "name": "Gujarat",
-          "short_name": "GUJ"
-        },
-        "team2": {
-          "id": 242,
-          "name": "Hyderabad",
-          "short_name": "HYD"
-        }
-      },
-      "venue": {
-        "ground": "KSCA Cricket (2) Ground",
-        "city": "Alur",
-        "country": "India"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 165821,
-      "category": "Domestic",
-      "series": "Vijay Hazare Trophy Elite 2026-27",
-      "match_desc": "Group C",
-      "match_format": "ODI",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "SAT, DEC 19 2026",
-        "time_utc": "2026-12-19 03:30 UTC",
-        "timestamp_millis": 1797651000000
-      },
-      "teams": {
-        "team1": {
-          "id": 251,
-          "name": "Himachal Pradesh",
-          "short_name": "HP"
-        },
-        "team2": {
-          "id": 375,
-          "name": "Chhattisgarh",
-          "short_name": "CG"
-        }
-      },
-      "venue": {
-        "ground": "ADSA Railways Cricket Ground",
-        "city": "Ahmedabad",
-        "country": "India"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 165721,
-      "category": "Domestic",
-      "series": "Vijay Hazare Trophy Elite 2026-27",
-      "match_desc": "Group A",
-      "match_format": "ODI",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "SAT, DEC 19 2026",
-        "time_utc": "2026-12-19 03:30 UTC",
-        "timestamp_millis": 1797651000000
-      },
-      "teams": {
-        "team1": {
-          "id": 92,
-          "name": "Tamil Nadu",
-          "short_name": "TN"
-        },
-        "team2": {
-          "id": 167,
-          "name": "Madhya Pradesh",
-          "short_name": "MP"
-        }
-      },
-      "venue": {
-        "ground": "TBC",
-        "city": "TBC",
-        "country": "TBC"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 165791,
-      "category": "Domestic",
-      "series": "Vijay Hazare Trophy Elite 2026-27",
-      "match_desc": "Group B",
-      "match_format": "ODI",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "SAT, DEC 19 2026",
-        "time_utc": "2026-12-19 03:30 UTC",
-        "timestamp_millis": 1797651000000
-      },
-      "teams": {
-        "team1": {
-          "id": 95,
-          "name": "Mumbai",
-          "short_name": "MUM"
-        },
-        "team2": {
-          "id": 243,
-          "name": "Jharkhand",
-          "short_name": "JHKD"
-        }
-      },
-      "venue": {
-        "ground": "KSCA Cricket (3) Ground",
-        "city": "Alur",
-        "country": "India"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 165811,
-      "category": "Domestic",
-      "series": "Vijay Hazare Trophy Elite 2026-27",
-      "match_desc": "Group C",
-      "match_format": "ODI",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "SAT, DEC 19 2026",
-        "time_utc": "2026-12-19 03:30 UTC",
-        "timestamp_millis": 1797651000000
-      },
-      "teams": {
-        "team1": {
-          "id": 245,
-          "name": "Punjab",
-          "short_name": "PUN"
-        },
-        "team2": {
-          "id": 254,
-          "name": "Maharashtra",
-          "short_name": "MAH"
-        }
-      },
-      "venue": {
-        "ground": "Gujarat College Ground",
-        "city": "Ahmedabad",
-        "country": "India"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 165801,
-      "category": "Domestic",
-      "series": "Vijay Hazare Trophy Elite 2026-27",
-      "match_desc": "Group C",
-      "match_format": "ODI",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "SAT, DEC 19 2026",
-        "time_utc": "2026-12-19 03:30 UTC",
-        "timestamp_millis": 1797651000000
-      },
-      "teams": {
-        "team1": {
-          "id": 595,
-          "name": "Chandigarh",
-          "short_name": "CDG"
-        },
-        "team2": {
-          "id": 253,
-          "name": "Goa",
-          "short_name": "GOA"
-        }
-      },
-      "venue": {
-        "ground": "Lal Bahadur Shastri Stadium",
-        "city": "Vallabh Vidyanagar, Anand",
-        "country": "India"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 165761,
-      "category": "Domestic",
-      "series": "Vijay Hazare Trophy Elite 2026-27",
-      "match_desc": "Group B",
-      "match_format": "ODI",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "SAT, DEC 19 2026",
-        "time_utc": "2026-12-19 03:30 UTC",
-        "timestamp_millis": 1797651000000
-      },
-      "teams": {
-        "team1": {
-          "id": 94,
-          "name": "Saurashtra",
-          "short_name": "SAUR"
-        },
-        "team2": {
-          "id": 250,
-          "name": "Services",
-          "short_name": "SER"
-        }
-      },
-      "venue": {
-        "ground": "M. Chinnaswamy Stadium",
-        "city": "Bengaluru",
-        "country": "India"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 165751,
-      "category": "Domestic",
-      "series": "Vijay Hazare Trophy Elite 2026-27",
-      "match_desc": "Group A",
-      "match_format": "ODI",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "SAT, DEC 19 2026",
-        "time_utc": "2026-12-19 03:30 UTC",
-        "timestamp_millis": 1797651000000
-      },
-      "teams": {
-        "team1": {
-          "id": 241,
-          "name": "Andhra",
-          "short_name": "AP"
-        },
-        "team2": {
-          "id": 460,
-          "name": "Bihar",
-          "short_name": "BIH"
-        }
-      },
-      "venue": {
-        "ground": "Sanosara Cricket Ground B",
-        "city": "Rajkot",
-        "country": "India"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 165831,
-      "category": "Domestic",
-      "series": "Vijay Hazare Trophy Elite 2026-27",
-      "match_desc": "Group C",
-      "match_format": "ODI",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "SAT, DEC 19 2026",
-        "time_utc": "2026-12-19 03:30 UTC",
-        "timestamp_millis": 1797651000000
-      },
-      "teams": {
-        "team1": {
-          "id": 81,
-          "name": "Delhi",
-          "short_name": "DEL"
-        },
-        "team2": {
-          "id": 171,
-          "name": "Rajasthan",
-          "short_name": "RAJ"
-        }
-      },
-      "venue": {
-        "ground": "Gokulbhai Somabhai Patel Stadium",
-        "city": "Nadiad",
         "country": "India"
       },
       "broadcasters": [
@@ -4211,6 +3673,456 @@
       ]
     },
     {
+      "match_id": 165721,
+      "category": "Domestic",
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "match_desc": "Group A",
+      "match_format": "ODI",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "SAT, DEC 19 2026",
+        "time_utc": "2026-12-19 03:30 UTC",
+        "timestamp_millis": 1797651000000
+      },
+      "teams": {
+        "team1": {
+          "id": 92,
+          "name": "Tamil Nadu",
+          "short_name": "TN"
+        },
+        "team2": {
+          "id": 167,
+          "name": "Madhya Pradesh",
+          "short_name": "MP"
+        }
+      },
+      "venue": {
+        "ground": "TBC",
+        "city": "TBC",
+        "country": "TBC"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 165781,
+      "category": "Domestic",
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "match_desc": "Group B",
+      "match_format": "ODI",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "SAT, DEC 19 2026",
+        "time_utc": "2026-12-19 03:30 UTC",
+        "timestamp_millis": 1797651000000
+      },
+      "teams": {
+        "team1": {
+          "id": 163,
+          "name": "Gujarat",
+          "short_name": "GUJ"
+        },
+        "team2": {
+          "id": 242,
+          "name": "Hyderabad",
+          "short_name": "HYD"
+        }
+      },
+      "venue": {
+        "ground": "KSCA Cricket (2) Ground",
+        "city": "Alur",
+        "country": "India"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 165821,
+      "category": "Domestic",
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "match_desc": "Group C",
+      "match_format": "ODI",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "SAT, DEC 19 2026",
+        "time_utc": "2026-12-19 03:30 UTC",
+        "timestamp_millis": 1797651000000
+      },
+      "teams": {
+        "team1": {
+          "id": 251,
+          "name": "Himachal Pradesh",
+          "short_name": "HP"
+        },
+        "team2": {
+          "id": 375,
+          "name": "Chhattisgarh",
+          "short_name": "CG"
+        }
+      },
+      "venue": {
+        "ground": "ADSA Railways Cricket Ground",
+        "city": "Ahmedabad",
+        "country": "India"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 165761,
+      "category": "Domestic",
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "match_desc": "Group B",
+      "match_format": "ODI",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "SAT, DEC 19 2026",
+        "time_utc": "2026-12-19 03:30 UTC",
+        "timestamp_millis": 1797651000000
+      },
+      "teams": {
+        "team1": {
+          "id": 94,
+          "name": "Saurashtra",
+          "short_name": "SAUR"
+        },
+        "team2": {
+          "id": 250,
+          "name": "Services",
+          "short_name": "SER"
+        }
+      },
+      "venue": {
+        "ground": "M. Chinnaswamy Stadium",
+        "city": "Bengaluru",
+        "country": "India"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 165791,
+      "category": "Domestic",
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "match_desc": "Group B",
+      "match_format": "ODI",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "SAT, DEC 19 2026",
+        "time_utc": "2026-12-19 03:30 UTC",
+        "timestamp_millis": 1797651000000
+      },
+      "teams": {
+        "team1": {
+          "id": 95,
+          "name": "Mumbai",
+          "short_name": "MUM"
+        },
+        "team2": {
+          "id": 243,
+          "name": "Jharkhand",
+          "short_name": "JHKD"
+        }
+      },
+      "venue": {
+        "ground": "KSCA Cricket (3) Ground",
+        "city": "Alur",
+        "country": "India"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 165811,
+      "category": "Domestic",
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "match_desc": "Group C",
+      "match_format": "ODI",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "SAT, DEC 19 2026",
+        "time_utc": "2026-12-19 03:30 UTC",
+        "timestamp_millis": 1797651000000
+      },
+      "teams": {
+        "team1": {
+          "id": 245,
+          "name": "Punjab",
+          "short_name": "PUN"
+        },
+        "team2": {
+          "id": 254,
+          "name": "Maharashtra",
+          "short_name": "MAH"
+        }
+      },
+      "venue": {
+        "ground": "Gujarat College Ground",
+        "city": "Ahmedabad",
+        "country": "India"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 165801,
+      "category": "Domestic",
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "match_desc": "Group C",
+      "match_format": "ODI",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "SAT, DEC 19 2026",
+        "time_utc": "2026-12-19 03:30 UTC",
+        "timestamp_millis": 1797651000000
+      },
+      "teams": {
+        "team1": {
+          "id": 595,
+          "name": "Chandigarh",
+          "short_name": "CDG"
+        },
+        "team2": {
+          "id": 253,
+          "name": "Goa",
+          "short_name": "GOA"
+        }
+      },
+      "venue": {
+        "ground": "Lal Bahadur Shastri Stadium",
+        "city": "Vallabh Vidyanagar, Anand",
+        "country": "India"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 165751,
+      "category": "Domestic",
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "match_desc": "Group A",
+      "match_format": "ODI",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "SAT, DEC 19 2026",
+        "time_utc": "2026-12-19 03:30 UTC",
+        "timestamp_millis": 1797651000000
+      },
+      "teams": {
+        "team1": {
+          "id": 241,
+          "name": "Andhra",
+          "short_name": "AP"
+        },
+        "team2": {
+          "id": 460,
+          "name": "Bihar",
+          "short_name": "BIH"
+        }
+      },
+      "venue": {
+        "ground": "Sanosara Cricket Ground B",
+        "city": "Rajkot",
+        "country": "India"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 165831,
+      "category": "Domestic",
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "match_desc": "Group C",
+      "match_format": "ODI",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "SAT, DEC 19 2026",
+        "time_utc": "2026-12-19 03:30 UTC",
+        "timestamp_millis": 1797651000000
+      },
+      "teams": {
+        "team1": {
+          "id": 81,
+          "name": "Delhi",
+          "short_name": "DEL"
+        },
+        "team2": {
+          "id": 171,
+          "name": "Rajasthan",
+          "short_name": "RAJ"
+        }
+      },
+      "venue": {
+        "ground": "Gokulbhai Somabhai Patel Stadium",
+        "city": "Nadiad",
+        "country": "India"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
       "match_id": 163261,
       "category": "Domestic",
       "series": "Vijay Hazare Trophy Plate 2026",
@@ -4361,130 +4273,6 @@
       ]
     },
     {
-      "match_id": 171890,
-      "category": "Domestic",
-      "series": "CSA Four-Day Series Division One 2026-27",
-      "match_desc": "24th Match, Day 3",
-      "match_format": "TEST",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "SAT, DEC 19 2026",
-        "time_utc": "2026-12-19 08:00 UTC",
-        "timestamp_millis": 1797667200000
-      },
-      "teams": {
-        "team1": {
-          "id": 90,
-          "name": "Dolphins",
-          "short_name": "DOL"
-        },
-        "team2": {
-          "id": 89,
-          "name": "Titans",
-          "short_name": "TIT"
-        }
-      },
-      "venue": {
-        "ground": "Kingsmead",
-        "city": "Durban",
-        "country": "South Africa"
-      },
-      "broadcasters": [
-        {
-          "channel": "SuperSport",
-          "region": "South Africa",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/supersport.svg"
-        },
-        {
-          "channel": "Sports18",
-          "region": "India",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sports18.svg"
-        },
-        {
-          "channel": "JioCinema",
-          "region": "India",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/jiocinema.svg"
-        },
-        {
-          "channel": "Sky Sports Cricket",
-          "region": "United Kingdom",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 171897,
-      "category": "Domestic",
-      "series": "CSA Four-Day Series Division One 2026-27",
-      "match_desc": "25th Match, Day 3",
-      "match_format": "TEST",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "SAT, DEC 19 2026",
-        "time_utc": "2026-12-19 08:00 UTC",
-        "timestamp_millis": 1797667200000
-      },
-      "teams": {
-        "team1": {
-          "id": 922,
-          "name": "North West - Eastvaal Renault Dragons",
-          "short_name": "NWEST"
-        },
-        "team2": {
-          "id": 281,
-          "name": "Knights",
-          "short_name": "KNG"
-        }
-      },
-      "venue": {
-        "ground": "Senwes Park",
-        "city": "Potchefstroom",
-        "country": "South Africa"
-      },
-      "broadcasters": [
-        {
-          "channel": "SuperSport",
-          "region": "South Africa",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/supersport.svg"
-        },
-        {
-          "channel": "Sports18",
-          "region": "India",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sports18.svg"
-        },
-        {
-          "channel": "JioCinema",
-          "region": "India",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/jiocinema.svg"
-        },
-        {
-          "channel": "Sky Sports Cricket",
-          "region": "United Kingdom",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
       "match_id": 171881,
       "category": "Domestic",
       "series": "CSA Four-Day Series Division One 2026-27",
@@ -4573,6 +4361,130 @@
       "venue": {
         "ground": "Boland Park",
         "city": "Paarl",
+        "country": "South Africa"
+      },
+      "broadcasters": [
+        {
+          "channel": "SuperSport",
+          "region": "South Africa",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/supersport.svg"
+        },
+        {
+          "channel": "Sports18",
+          "region": "India",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sports18.svg"
+        },
+        {
+          "channel": "JioCinema",
+          "region": "India",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/jiocinema.svg"
+        },
+        {
+          "channel": "Sky Sports Cricket",
+          "region": "United Kingdom",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 171890,
+      "category": "Domestic",
+      "series": "CSA Four-Day Series Division One 2026-27",
+      "match_desc": "24th Match, Day 3",
+      "match_format": "TEST",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "SAT, DEC 19 2026",
+        "time_utc": "2026-12-19 08:00 UTC",
+        "timestamp_millis": 1797667200000
+      },
+      "teams": {
+        "team1": {
+          "id": 90,
+          "name": "Dolphins",
+          "short_name": "DOL"
+        },
+        "team2": {
+          "id": 89,
+          "name": "Titans",
+          "short_name": "TIT"
+        }
+      },
+      "venue": {
+        "ground": "Kingsmead",
+        "city": "Durban",
+        "country": "South Africa"
+      },
+      "broadcasters": [
+        {
+          "channel": "SuperSport",
+          "region": "South Africa",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/supersport.svg"
+        },
+        {
+          "channel": "Sports18",
+          "region": "India",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sports18.svg"
+        },
+        {
+          "channel": "JioCinema",
+          "region": "India",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/jiocinema.svg"
+        },
+        {
+          "channel": "Sky Sports Cricket",
+          "region": "United Kingdom",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 171897,
+      "category": "Domestic",
+      "series": "CSA Four-Day Series Division One 2026-27",
+      "match_desc": "25th Match, Day 3",
+      "match_format": "TEST",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "SAT, DEC 19 2026",
+        "time_utc": "2026-12-19 08:00 UTC",
+        "timestamp_millis": 1797667200000
+      },
+      "teams": {
+        "team1": {
+          "id": 922,
+          "name": "North West - Eastvaal Renault Dragons",
+          "short_name": "NWEST"
+        },
+        "team2": {
+          "id": 281,
+          "name": "Knights",
+          "short_name": "KNG"
+        }
+      },
+      "venue": {
+        "ground": "Senwes Park",
+        "city": "Potchefstroom",
         "country": "South Africa"
       },
       "broadcasters": [
@@ -5929,6 +5841,156 @@
       ]
     },
     {
+      "match_id": 165921,
+      "category": "Domestic",
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "match_desc": "Group B",
+      "match_format": "ODI",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "MON, DEC 21 2026",
+        "time_utc": "2026-12-21 03:30 UTC",
+        "timestamp_millis": 1797823800000
+      },
+      "teams": {
+        "team1": {
+          "id": 250,
+          "name": "Services",
+          "short_name": "SER"
+        },
+        "team2": {
+          "id": 243,
+          "name": "Jharkhand",
+          "short_name": "JHKD"
+        }
+      },
+      "venue": {
+        "ground": "KSCA Cricket Ground",
+        "city": "Alur",
+        "country": "India"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 165881,
+      "category": "Domestic",
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "match_desc": "Group A",
+      "match_format": "ODI",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "MON, DEC 21 2026",
+        "time_utc": "2026-12-21 03:30 UTC",
+        "timestamp_millis": 1797823800000
+      },
+      "teams": {
+        "team1": {
+          "id": 167,
+          "name": "Madhya Pradesh",
+          "short_name": "MP"
+        },
+        "team2": {
+          "id": 460,
+          "name": "Bihar",
+          "short_name": "BIH"
+        }
+      },
+      "venue": {
+        "ground": "Niranjan Shah Stadium C",
+        "city": "Rajkot",
+        "country": "India"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 165891,
+      "category": "Domestic",
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "match_desc": "Group A",
+      "match_format": "ODI",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "MON, DEC 21 2026",
+        "time_utc": "2026-12-21 03:30 UTC",
+        "timestamp_millis": 1797823800000
+      },
+      "teams": {
+        "team1": {
+          "id": 92,
+          "name": "Tamil Nadu",
+          "short_name": "TN"
+        },
+        "team2": {
+          "id": 241,
+          "name": "Andhra",
+          "short_name": "AP"
+        }
+      },
+      "venue": {
+        "ground": "Sanosara Cricket Ground A",
+        "city": "Rajkot",
+        "country": "India"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
       "match_id": 165931,
       "category": "Domestic",
       "series": "Vijay Hazare Trophy Elite 2026-27",
@@ -6004,106 +6066,6 @@
       },
       "venue": {
         "ground": "ADSA Railways Cricket Ground",
-        "city": "Ahmedabad",
-        "country": "India"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 165941,
-      "category": "Domestic",
-      "series": "Vijay Hazare Trophy Elite 2026-27",
-      "match_desc": "Group B",
-      "match_format": "ODI",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "MON, DEC 21 2026",
-        "time_utc": "2026-12-21 03:30 UTC",
-        "timestamp_millis": 1797823800000
-      },
-      "teams": {
-        "team1": {
-          "id": 163,
-          "name": "Gujarat",
-          "short_name": "GUJ"
-        },
-        "team2": {
-          "id": 200,
-          "name": "Haryana",
-          "short_name": "HAR"
-        }
-      },
-      "venue": {
-        "ground": "KSCA Cricket (3) Ground",
-        "city": "Alur",
-        "country": "India"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 165953,
-      "category": "Domestic",
-      "series": "Vijay Hazare Trophy Elite 2026-27",
-      "match_desc": "Group C",
-      "match_format": "ODI",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "MON, DEC 21 2026",
-        "time_utc": "2026-12-21 03:30 UTC",
-        "timestamp_millis": 1797823800000
-      },
-      "teams": {
-        "team1": {
-          "id": 253,
-          "name": "Goa",
-          "short_name": "GOA"
-        },
-        "team2": {
-          "id": 171,
-          "name": "Rajasthan",
-          "short_name": "RAJ"
-        }
-      },
-      "venue": {
-        "ground": "Gujarat College Ground",
         "city": "Ahmedabad",
         "country": "India"
       },
@@ -6279,10 +6241,10 @@
       ]
     },
     {
-      "match_id": 165901,
+      "match_id": 165941,
       "category": "Domestic",
       "series": "Vijay Hazare Trophy Elite 2026-27",
-      "match_desc": "Group A",
+      "match_desc": "Group B",
       "match_format": "ODI",
       "status": "Scheduled",
       "schedule": {
@@ -6292,19 +6254,69 @@
       },
       "teams": {
         "team1": {
-          "id": 467,
-          "name": "Uttarakhand",
-          "short_name": "UTK"
+          "id": 163,
+          "name": "Gujarat",
+          "short_name": "GUJ"
         },
         "team2": {
-          "id": 170,
-          "name": "Baroda",
-          "short_name": "BRD"
+          "id": 200,
+          "name": "Haryana",
+          "short_name": "HAR"
         }
       },
       "venue": {
-        "ground": "Sanosara Cricket Ground B",
-        "city": "Rajkot",
+        "ground": "KSCA Cricket (3) Ground",
+        "city": "Alur",
+        "country": "India"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 165953,
+      "category": "Domestic",
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "match_desc": "Group C",
+      "match_format": "ODI",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "MON, DEC 21 2026",
+        "time_utc": "2026-12-21 03:30 UTC",
+        "timestamp_millis": 1797823800000
+      },
+      "teams": {
+        "team1": {
+          "id": 253,
+          "name": "Goa",
+          "short_name": "GOA"
+        },
+        "team2": {
+          "id": 171,
+          "name": "Rajasthan",
+          "short_name": "RAJ"
+        }
+      },
+      "venue": {
+        "ground": "Gujarat College Ground",
+        "city": "Ahmedabad",
         "country": "India"
       },
       "broadcasters": [
@@ -6379,57 +6391,7 @@
       ]
     },
     {
-      "match_id": 165921,
-      "category": "Domestic",
-      "series": "Vijay Hazare Trophy Elite 2026-27",
-      "match_desc": "Group B",
-      "match_format": "ODI",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "MON, DEC 21 2026",
-        "time_utc": "2026-12-21 03:30 UTC",
-        "timestamp_millis": 1797823800000
-      },
-      "teams": {
-        "team1": {
-          "id": 250,
-          "name": "Services",
-          "short_name": "SER"
-        },
-        "team2": {
-          "id": 243,
-          "name": "Jharkhand",
-          "short_name": "JHKD"
-        }
-      },
-      "venue": {
-        "ground": "KSCA Cricket Ground",
-        "city": "Alur",
-        "country": "India"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 165881,
+      "match_id": 165901,
       "category": "Domestic",
       "series": "Vijay Hazare Trophy Elite 2026-27",
       "match_desc": "Group A",
@@ -6442,18 +6404,18 @@
       },
       "teams": {
         "team1": {
-          "id": 167,
-          "name": "Madhya Pradesh",
-          "short_name": "MP"
+          "id": 467,
+          "name": "Uttarakhand",
+          "short_name": "UTK"
         },
         "team2": {
-          "id": 460,
-          "name": "Bihar",
-          "short_name": "BIH"
+          "id": 170,
+          "name": "Baroda",
+          "short_name": "BRD"
         }
       },
       "venue": {
-        "ground": "Niranjan Shah Stadium C",
+        "ground": "Sanosara Cricket Ground B",
         "city": "Rajkot",
         "country": "India"
       },
@@ -6479,10 +6441,10 @@
       ]
     },
     {
-      "match_id": 165891,
+      "match_id": 163277,
       "category": "Domestic",
-      "series": "Vijay Hazare Trophy Elite 2026-27",
-      "match_desc": "Group A",
+      "series": "Vijay Hazare Trophy Plate 2026",
+      "match_desc": "Plate",
       "match_format": "ODI",
       "status": "Scheduled",
       "schedule": {
@@ -6492,19 +6454,19 @@
       },
       "teams": {
         "team1": {
-          "id": 92,
-          "name": "Tamil Nadu",
-          "short_name": "TN"
+          "id": 462,
+          "name": "Meghalaya",
+          "short_name": "MGLY"
         },
         "team2": {
-          "id": 241,
-          "name": "Andhra",
-          "short_name": "AP"
+          "id": 466,
+          "name": "Sikkim",
+          "short_name": "SKM"
         }
       },
       "venue": {
-        "ground": "Sanosara Cricket Ground A",
-        "city": "Rajkot",
+        "ground": "Neena Vinod Agarwal Sports Academy",
+        "city": "Indore",
         "country": "India"
       },
       "broadcasters": [
@@ -6604,56 +6566,6 @@
       },
       "venue": {
         "ground": "Emerald High School Ground",
-        "city": "Indore",
-        "country": "India"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 163277,
-      "category": "Domestic",
-      "series": "Vijay Hazare Trophy Plate 2026",
-      "match_desc": "Plate",
-      "match_format": "ODI",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "MON, DEC 21 2026",
-        "time_utc": "2026-12-21 03:30 UTC",
-        "timestamp_millis": 1797823800000
-      },
-      "teams": {
-        "team1": {
-          "id": 462,
-          "name": "Meghalaya",
-          "short_name": "MGLY"
-        },
-        "team2": {
-          "id": 466,
-          "name": "Sikkim",
-          "short_name": "SKM"
-        }
-      },
-      "venue": {
-        "ground": "Neena Vinod Agarwal Sports Academy",
         "city": "Indore",
         "country": "India"
       },
