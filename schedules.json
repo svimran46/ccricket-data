@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Cricket Match Schedules & Broadcasters",
-    "last_updated_utc": "2026-12-22T22:32:45.677509+00:00",
+    "last_updated_utc": "2026-12-23T03:44:02.543305+00:00",
     "total_matches": 73,
     "categories": [
       "International",
@@ -13,7 +13,7 @@
     {
       "match_id": 185810,
       "category": "International",
-      "series": " Uzbekistan tour of Thailand, 2026",
+      "series": "Uzbekistan tour of Thailand, 2026",
       "match_desc": "1st T20I",
       "match_format": "T20",
       "status": "Scheduled",
@@ -63,7 +63,7 @@
     {
       "match_id": 185811,
       "category": "International",
-      "series": " Uzbekistan tour of Thailand, 2026",
+      "series": "Uzbekistan tour of Thailand, 2026",
       "match_desc": "2nd T20I",
       "match_format": "T20",
       "status": "Scheduled",
@@ -169,7 +169,7 @@
     {
       "match_id": 185812,
       "category": "International",
-      "series": " Uzbekistan tour of Thailand, 2026",
+      "series": "Uzbekistan tour of Thailand, 2026",
       "match_desc": "3rd T20I",
       "match_format": "T20",
       "status": "Scheduled",
@@ -219,7 +219,7 @@
     {
       "match_id": 185813,
       "category": "International",
-      "series": " Uzbekistan tour of Thailand, 2026",
+      "series": "Uzbekistan tour of Thailand, 2026",
       "match_desc": "4th T20I",
       "match_format": "T20",
       "status": "Scheduled",
