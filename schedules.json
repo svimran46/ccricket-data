@@ -1,8 +1,8 @@
 {
   "metadata": {
     "title": "Cricket Match Schedules & Broadcasters",
-    "last_updated_utc": "2026-12-23T03:44:02.543305+00:00",
-    "total_matches": 73,
+    "last_updated_utc": "2026-12-23T12:45:29.913683+00:00",
+    "total_matches": 71,
     "categories": [
       "International",
       "T20 Leagues",
@@ -10,56 +10,6 @@
     ]
   },
   "matches": [
-    {
-      "match_id": 185810,
-      "category": "International",
-      "series": "Uzbekistan tour of Thailand, 2026",
-      "match_desc": "1st T20I",
-      "match_format": "T20",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "WED, DEC 23 2026",
-        "time_utc": "2026-12-23 02:30 UTC",
-        "timestamp_millis": 1797993000000
-      },
-      "teams": {
-        "team1": {
-          "id": 384,
-          "name": "Thailand",
-          "short_name": "THAI"
-        },
-        "team2": {
-          "id": 3433,
-          "name": "Uzbekistan",
-          "short_name": "UZ"
-        }
-      },
-      "venue": {
-        "ground": "Terdthai Cricket Ground",
-        "city": "Bangkok",
-        "country": "Thailand"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
     {
       "match_id": 185811,
       "category": "International",
@@ -547,68 +497,6 @@
       ]
     },
     {
-      "match_id": 167491,
-      "category": "T20 Leagues",
-      "series": "Big Bash League 2026-27",
-      "match_desc": "10th Match",
-      "match_format": "T20",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "WED, DEC 23 2026",
-        "time_utc": "2026-12-23 08:15 UTC",
-        "timestamp_millis": 1798013700000
-      },
-      "teams": {
-        "team1": {
-          "id": 199,
-          "name": "Adelaide Strikers",
-          "short_name": "ADS"
-        },
-        "team2": {
-          "id": 192,
-          "name": "Sydney Thunder",
-          "short_name": "SYT"
-        }
-      },
-      "venue": {
-        "ground": "Adelaide Oval",
-        "city": "Adelaide",
-        "country": "Australia"
-      },
-      "broadcasters": [
-        {
-          "channel": "Seven Network",
-          "region": "Australia",
-          "type": "Free-to-Air TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/channel7.svg"
-        },
-        {
-          "channel": "Fox Cricket",
-          "region": "Australia",
-          "type": "Subscription TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
-        },
-        {
-          "channel": "Star Sports",
-          "region": "India",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
-        },
-        {
-          "channel": "Sky Sports Cricket",
-          "region": "United Kingdom",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
       "match_id": 167501,
       "category": "T20 Leagues",
       "series": "Big Bash League 2026-27",
@@ -1069,51 +957,63 @@
       ]
     },
     {
-      "match_id": 179291,
-      "category": "Domestic",
-      "series": "Indian Softball Cricket League 2026",
-      "match_desc": "110th Match, Group D",
+      "match_id": 167541,
+      "category": "T20 Leagues",
+      "series": "Big Bash League 2026-27",
+      "match_desc": "16th Match",
       "match_format": "T20",
       "status": "Scheduled",
       "schedule": {
-        "date": "WED, DEC 23 2026",
-        "time_utc": "2026-12-23 09:30 UTC",
-        "timestamp_millis": 1798018200000
+        "date": "TUE, DEC 29 2026",
+        "time_utc": "2026-12-29 08:15 UTC",
+        "timestamp_millis": 1798532100000
       },
       "teams": {
         "team1": {
-          "id": 3883,
-          "name": "Jharkhand Vanguard",
-          "short_name": "JHV"
+          "id": 194,
+          "name": "Hobart Hurricanes",
+          "short_name": "HBH"
         },
         "team2": {
-          "id": 3920,
-          "name": "MP Malwa Royals",
-          "short_name": "MPMR"
+          "id": 196,
+          "name": "Melbourne Stars",
+          "short_name": "MLS"
         }
       },
       "venue": {
-        "ground": "Acharya Stadium",
-        "city": "Bengaluru",
-        "country": "India"
+        "ground": "Bellerive Oval",
+        "city": "Hobart",
+        "country": "Australia"
       },
       "broadcasters": [
         {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+          "channel": "Seven Network",
+          "region": "Australia",
+          "type": "Free-to-Air TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/channel7.svg"
         },
         {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+          "channel": "Fox Cricket",
+          "region": "Australia",
+          "type": "Subscription TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
+        },
+        {
+          "channel": "Star Sports",
+          "region": "India",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
+        },
+        {
+          "channel": "Sky Sports Cricket",
+          "region": "United Kingdom",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
         },
         {
           "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
+          "region": "USA",
+          "type": "TV",
           "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
         }
       ]
