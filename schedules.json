@@ -1,8 +1,8 @@
 {
   "metadata": {
     "title": "Cricket Match Schedules & Broadcasters",
-    "last_updated_utc": "2026-12-25T03:30:59.365419+00:00",
-    "total_matches": 80,
+    "last_updated_utc": "2026-12-25T12:42:17.174764+00:00",
+    "total_matches": 83,
     "categories": [
       "International",
       "T20 Leagues",
@@ -10,106 +10,6 @@
     ]
   },
   "matches": [
-    {
-      "match_id": 185812,
-      "category": "International",
-      "series": "Uzbekistan tour of Thailand, 2026",
-      "match_desc": "3rd T20I",
-      "match_format": "T20",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "FRI, DEC 25 2026",
-        "time_utc": "2026-12-25 02:30 UTC",
-        "timestamp_millis": 1798165800000
-      },
-      "teams": {
-        "team1": {
-          "id": 384,
-          "name": "Thailand",
-          "short_name": "THAI"
-        },
-        "team2": {
-          "id": 3433,
-          "name": "Uzbekistan",
-          "short_name": "UZ"
-        }
-      },
-      "venue": {
-        "ground": "Terdthai Cricket Ground",
-        "city": "Bangkok",
-        "country": "Thailand"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 185813,
-      "category": "International",
-      "series": "Uzbekistan tour of Thailand, 2026",
-      "match_desc": "4th T20I",
-      "match_format": "T20",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "FRI, DEC 25 2026",
-        "time_utc": "2026-12-25 06:30 UTC",
-        "timestamp_millis": 1798180200000
-      },
-      "teams": {
-        "team1": {
-          "id": 384,
-          "name": "Thailand",
-          "short_name": "THAI"
-        },
-        "team2": {
-          "id": 3433,
-          "name": "Uzbekistan",
-          "short_name": "UZ"
-        }
-      },
-      "venue": {
-        "ground": "Terdthai Cricket Ground",
-        "city": "Bangkok",
-        "country": "Thailand"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
     {
       "match_id": 151239,
       "category": "International",
@@ -940,6 +840,286 @@
           "channel": "Willow TV",
           "region": "USA & North America",
           "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 151250,
+      "category": "International",
+      "series": "New Zealand tour of Australia, 2026-27",
+      "match_desc": "4th Test, Day 2",
+      "match_format": "TEST",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "TUE, JAN 05 2027",
+        "time_utc": "2027-01-04 23:30 UTC",
+        "timestamp_millis": 1799105400000
+      },
+      "teams": {
+        "team1": {
+          "id": 4,
+          "name": "Australia",
+          "short_name": "AUS"
+        },
+        "team2": {
+          "id": 13,
+          "name": "New Zealand",
+          "short_name": "NZ"
+        }
+      },
+      "venue": {
+        "ground": "Sydney Cricket Ground",
+        "city": "Sydney",
+        "country": "Australia"
+      },
+      "broadcasters": [
+        {
+          "channel": "Seven Network",
+          "region": "Australia (Host)",
+          "type": "Free-to-Air",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/channel7.svg"
+        },
+        {
+          "channel": "Fox Cricket",
+          "region": "Australia (Host)",
+          "type": "TV & Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
+        },
+        {
+          "channel": "Star Sports",
+          "region": "India",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
+        },
+        {
+          "channel": "TNT Sports",
+          "region": "United Kingdom",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/tnt_sports.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 148050,
+      "category": "International",
+      "series": "England tour of South Africa, 2026-27",
+      "match_desc": "3rd Test, Day 3",
+      "match_format": "TEST",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "TUE, JAN 05 2027",
+        "time_utc": "2027-01-05 08:30 UTC",
+        "timestamp_millis": 1799137800000
+      },
+      "teams": {
+        "team1": {
+          "id": 11,
+          "name": "South Africa",
+          "short_name": "RSA"
+        },
+        "team2": {
+          "id": 9,
+          "name": "England",
+          "short_name": "ENG"
+        }
+      },
+      "venue": {
+        "ground": "Newlands",
+        "city": "Cape Town",
+        "country": "South Africa"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 151250,
+      "category": "International",
+      "series": "New Zealand tour of Australia, 2026-27",
+      "match_desc": "4th Test, Day 3",
+      "match_format": "TEST",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "WED, JAN 06 2027",
+        "time_utc": "2027-01-05 23:30 UTC",
+        "timestamp_millis": 1799191800000
+      },
+      "teams": {
+        "team1": {
+          "id": 4,
+          "name": "Australia",
+          "short_name": "AUS"
+        },
+        "team2": {
+          "id": 13,
+          "name": "New Zealand",
+          "short_name": "NZ"
+        }
+      },
+      "venue": {
+        "ground": "Sydney Cricket Ground",
+        "city": "Sydney",
+        "country": "Australia"
+      },
+      "broadcasters": [
+        {
+          "channel": "Seven Network",
+          "region": "Australia (Host)",
+          "type": "Free-to-Air",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/channel7.svg"
+        },
+        {
+          "channel": "Fox Cricket",
+          "region": "Australia (Host)",
+          "type": "TV & Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
+        },
+        {
+          "channel": "Star Sports",
+          "region": "India",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
+        },
+        {
+          "channel": "TNT Sports",
+          "region": "United Kingdom",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/tnt_sports.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 148050,
+      "category": "International",
+      "series": "England tour of South Africa, 2026-27",
+      "match_desc": "3rd Test, Day 4",
+      "match_format": "TEST",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "WED, JAN 06 2027",
+        "time_utc": "2027-01-06 08:30 UTC",
+        "timestamp_millis": 1799224200000
+      },
+      "teams": {
+        "team1": {
+          "id": 11,
+          "name": "South Africa",
+          "short_name": "RSA"
+        },
+        "team2": {
+          "id": 9,
+          "name": "England",
+          "short_name": "ENG"
+        }
+      },
+      "venue": {
+        "ground": "Newlands",
+        "city": "Cape Town",
+        "country": "South Africa"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 151690,
+      "category": "International",
+      "series": "Zimbabwe tour of India, 2027",
+      "match_desc": "2nd ODI",
+      "match_format": "ODI",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "WED, JAN 06 2027",
+        "time_utc": "2027-01-06 08:30 UTC",
+        "timestamp_millis": 1799224200000
+      },
+      "teams": {
+        "team1": {
+          "id": 2,
+          "name": "India",
+          "short_name": "IND"
+        },
+        "team2": {
+          "id": 12,
+          "name": "Zimbabwe",
+          "short_name": "ZIM"
+        }
+      },
+      "venue": {
+        "ground": "Rajiv Gandhi International Stadium",
+        "city": "Hyderabad",
+        "country": "India"
+      },
+      "broadcasters": [
+        {
+          "channel": "Sports18",
+          "region": "India (Host)",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sports18.svg"
+        },
+        {
+          "channel": "JioCinema",
+          "region": "India (Host)",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/jiocinema.svg"
+        },
+        {
+          "channel": "TNT Sports",
+          "region": "United Kingdom",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/tnt_sports.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & Canada",
+          "type": "TV",
           "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
         }
       ]
