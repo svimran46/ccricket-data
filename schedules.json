@@ -1,8 +1,8 @@
 {
   "metadata": {
     "title": "Cricket Match Schedules & Broadcasters",
-    "last_updated_utc": "2026-12-26T17:16:51.522659+00:00",
-    "total_matches": 82,
+    "last_updated_utc": "2026-12-26T21:07:14.767208+00:00",
+    "total_matches": 83,
     "categories": [
       "International",
       "T20 Leagues",
@@ -1731,80 +1731,6 @@
           "region": "USA",
           "type": "TV",
           "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 179373,
-      "category": "Domestic",
-      "series": "Indian Softball Cricket League 2026",
-      "match_desc": "Qualifier 2 (Winner of 30th and Winner of 119th)",
-      "match_format": "T20",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "SAT, DEC 26 2026",
-        "time_utc": "2026-12-26 15:30 UTC",
-        "timestamp_millis": 1798299000000
-      },
-      "teams": {
-        "team1": {
-          "id": 3693,
-          "name": "Andhra Warriors",
-          "short_name": "ANDW"
-        },
-        "team2": {
-          "id": 3943,
-          "name": "Maharashtra Super Strikers",
-          "short_name": "MSS"
-        }
-      },
-      "venue": {
-        "ground": "Acharya Stadium",
-        "city": "Bengaluru",
-        "country": "India"
-      },
-      "broadcasters": [
-        {
-          "channel": "Star Sports",
-          "region": "India / Subcontinent",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
-        },
-        {
-          "channel": "Disney+ Hotstar",
-          "region": "India / Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/hotstar.svg"
-        },
-        {
-          "channel": "Sky Sports Cricket",
-          "region": "United Kingdom",
-          "type": "TV & Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & Canada",
-          "type": "TV & Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        },
-        {
-          "channel": "Fox Cricket",
-          "region": "Australia",
-          "type": "TV & Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
-        },
-        {
-          "channel": "SuperSport",
-          "region": "South Africa",
-          "type": "TV & Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/supersport.svg"
-        },
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
         }
       ]
     },
@@ -4228,9 +4154,9 @@
       },
       "teams": {
         "team1": {
-          "id": 106,
-          "name": "TBC",
-          "short_name": "TBC"
+          "id": 3943,
+          "name": "Maharashtra Super Strikers",
+          "short_name": "MSS"
         },
         "team2": {
           "id": 106,
@@ -4477,6 +4403,106 @@
       "venue": {
         "ground": "Acharya Stadium",
         "city": "Bengaluru",
+        "country": "India"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 166437,
+      "category": "Domestic",
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "match_desc": "1st Quarter-Final (A1 v C2)",
+      "match_format": "ODI",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "SAT, JAN 02 2027",
+        "time_utc": "2027-01-02 03:30 UTC",
+        "timestamp_millis": 1798860600000
+      },
+      "teams": {
+        "team1": {
+          "id": 106,
+          "name": "TBC",
+          "short_name": "TBC"
+        },
+        "team2": {
+          "id": 106,
+          "name": "TBC",
+          "short_name": "TBC"
+        }
+      },
+      "venue": {
+        "ground": "ACA-VDCA Cricket Stadium",
+        "city": "Visakhapatnam",
+        "country": "India"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 166447,
+      "category": "Domestic",
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "match_desc": "2nd Quarter-Final (B1 v D2)",
+      "match_format": "ODI",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "SAT, JAN 02 2027",
+        "time_utc": "2027-01-02 03:30 UTC",
+        "timestamp_millis": 1798860600000
+      },
+      "teams": {
+        "team1": {
+          "id": 106,
+          "name": "TBC",
+          "short_name": "TBC"
+        },
+        "team2": {
+          "id": 106,
+          "name": "TBC",
+          "short_name": "TBC"
+        }
+      },
+      "venue": {
+        "ground": "Dr PVG Raju ACA Sports Complex",
+        "city": "Vizianagaram, Andhra Pradesh",
         "country": "India"
       },
       "broadcasters": [
