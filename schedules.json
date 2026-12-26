@@ -1,8 +1,8 @@
 {
   "metadata": {
     "title": "Cricket Match Schedules & Broadcasters",
-    "last_updated_utc": "2026-12-26T11:59:00.800100+00:00",
-    "total_matches": 83,
+    "last_updated_utc": "2026-12-26T17:16:51.522659+00:00",
+    "total_matches": 82,
     "categories": [
       "International",
       "T20 Leagues",
@@ -1125,68 +1125,6 @@
       ]
     },
     {
-      "match_id": 167520,
-      "category": "T20 Leagues",
-      "series": "Big Bash League 2026-27",
-      "match_desc": "13th Match",
-      "match_format": "T20",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "SAT, DEC 26 2026",
-        "time_utc": "2026-12-26 10:15 UTC",
-        "timestamp_millis": 1798280100000
-      },
-      "teams": {
-        "team1": {
-          "id": 197,
-          "name": "Perth Scorchers",
-          "short_name": "PRS"
-        },
-        "team2": {
-          "id": 196,
-          "name": "Melbourne Stars",
-          "short_name": "MLS"
-        }
-      },
-      "venue": {
-        "ground": "Perth Stadium",
-        "city": "Perth",
-        "country": "Australia"
-      },
-      "broadcasters": [
-        {
-          "channel": "Seven Network",
-          "region": "Australia",
-          "type": "Free-to-Air TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/channel7.svg"
-        },
-        {
-          "channel": "Fox Cricket",
-          "region": "Australia",
-          "type": "Subscription TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
-        },
-        {
-          "channel": "Star Sports",
-          "region": "India",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
-        },
-        {
-          "channel": "Sky Sports Cricket",
-          "region": "United Kingdom",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
       "match_id": 175850,
       "category": "T20 Leagues",
       "series": "Super Smash 2026-27",
@@ -1735,76 +1673,64 @@
       ]
     },
     {
-      "match_id": 179371,
-      "category": "Domestic",
-      "series": "Indian Softball Cricket League 2026",
-      "match_desc": "Qualifier 1 (Winner of 29th and Winner of 120th)",
+      "match_id": 167557,
+      "category": "T20 Leagues",
+      "series": "Big Bash League 2026-27",
+      "match_desc": "18th Match",
       "match_format": "T20",
       "status": "Scheduled",
       "schedule": {
-        "date": "SAT, DEC 26 2026",
-        "time_utc": "2026-12-26 13:30 UTC",
-        "timestamp_millis": 1798291800000
+        "date": "THU, DEC 31 2026",
+        "time_utc": "2026-12-31 08:15 UTC",
+        "timestamp_millis": 1798704900000
       },
       "teams": {
         "team1": {
-          "id": 3713,
-          "name": "UP Kings",
-          "short_name": "UPK"
+          "id": 199,
+          "name": "Adelaide Strikers",
+          "short_name": "ADS"
         },
         "team2": {
-          "id": 3900,
-          "name": "Real Challengers Bengaluru",
-          "short_name": "RCBNG"
+          "id": 196,
+          "name": "Melbourne Stars",
+          "short_name": "MLS"
         }
       },
       "venue": {
-        "ground": "Acharya Stadium",
-        "city": "Bengaluru",
-        "country": "India"
+        "ground": "Adelaide Oval",
+        "city": "Adelaide",
+        "country": "Australia"
       },
       "broadcasters": [
         {
-          "channel": "Star Sports",
-          "region": "India / Subcontinent",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
-        },
-        {
-          "channel": "Disney+ Hotstar",
-          "region": "India / Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/hotstar.svg"
-        },
-        {
-          "channel": "Sky Sports Cricket",
-          "region": "United Kingdom",
-          "type": "TV & Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & Canada",
-          "type": "TV & Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+          "channel": "Seven Network",
+          "region": "Australia",
+          "type": "Free-to-Air TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/channel7.svg"
         },
         {
           "channel": "Fox Cricket",
           "region": "Australia",
-          "type": "TV & Digital",
+          "type": "Subscription TV",
           "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
         },
         {
-          "channel": "SuperSport",
-          "region": "South Africa",
-          "type": "TV & Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/supersport.svg"
+          "channel": "Star Sports",
+          "region": "India",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
         },
         {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+          "channel": "Sky Sports Cricket",
+          "region": "United Kingdom",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
         }
       ]
     },
@@ -3266,9 +3192,9 @@
       },
       "teams": {
         "team1": {
-          "id": 106,
-          "name": "TBC",
-          "short_name": "TBC"
+          "id": 3713,
+          "name": "UP Kings",
+          "short_name": "UPK"
         },
         "team2": {
           "id": 106,
