@@ -1,8 +1,8 @@
 {
   "metadata": {
     "title": "Cricket Match Schedules & Broadcasters",
-    "last_updated_utc": "2026-12-26T03:29:25.376115+00:00",
-    "total_matches": 84,
+    "last_updated_utc": "2026-12-26T11:59:00.800100+00:00",
+    "total_matches": 83,
     "categories": [
       "International",
       "T20 Leagues",
@@ -1119,68 +1119,6 @@
         {
           "channel": "Willow TV",
           "region": "USA & Canada",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 167511,
-      "category": "T20 Leagues",
-      "series": "Big Bash League 2026-27",
-      "match_desc": "12th Match",
-      "match_format": "T20",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "SAT, DEC 26 2026",
-        "time_utc": "2026-12-26 07:05 UTC",
-        "timestamp_millis": 1798268700000
-      },
-      "teams": {
-        "team1": {
-          "id": 198,
-          "name": "Sydney Sixers",
-          "short_name": "SYS"
-        },
-        "team2": {
-          "id": 193,
-          "name": "Brisbane Heat",
-          "short_name": "BRH"
-        }
-      },
-      "venue": {
-        "ground": "Sydney Cricket Ground",
-        "city": "Sydney",
-        "country": "Australia"
-      },
-      "broadcasters": [
-        {
-          "channel": "Seven Network",
-          "region": "Australia",
-          "type": "Free-to-Air TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/channel7.svg"
-        },
-        {
-          "channel": "Fox Cricket",
-          "region": "Australia",
-          "type": "Subscription TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
-        },
-        {
-          "channel": "Star Sports",
-          "region": "India",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
-        },
-        {
-          "channel": "Sky Sports Cricket",
-          "region": "United Kingdom",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA",
           "type": "TV",
           "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
         }
