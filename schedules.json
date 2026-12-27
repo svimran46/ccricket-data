@@ -1,8 +1,8 @@
 {
   "metadata": {
     "title": "Cricket Match Schedules & Broadcasters",
-    "last_updated_utc": "2026-12-27T12:11:43.881047+00:00",
-    "total_matches": 67,
+    "last_updated_utc": "2026-12-27T21:36:47.986646+00:00",
+    "total_matches": 56,
     "categories": [
       "International",
       "T20 Leagues",
@@ -10,510 +10,6 @@
     ]
   },
   "matches": [
-    {
-      "match_id": 151239,
-      "category": "International",
-      "series": "New Zealand tour of Australia, 2026-27",
-      "match_desc": "3rd Test, Day 2",
-      "match_format": "TEST",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "SUN, DEC 27 2026",
-        "time_utc": "2026-12-26 23:30 UTC",
-        "timestamp_millis": 1798327800000
-      },
-      "teams": {
-        "team1": {
-          "id": 4,
-          "name": "Australia",
-          "short_name": "AUS"
-        },
-        "team2": {
-          "id": 13,
-          "name": "New Zealand",
-          "short_name": "NZ"
-        }
-      },
-      "venue": {
-        "ground": "Melbourne Cricket Ground",
-        "city": "Melbourne",
-        "country": "Australia"
-      },
-      "broadcasters": [
-        {
-          "channel": "Seven Network",
-          "region": "Australia (Host)",
-          "type": "Free-to-Air",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/channel7.svg"
-        },
-        {
-          "channel": "Fox Cricket",
-          "region": "Australia (Host)",
-          "type": "TV & Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
-        },
-        {
-          "channel": "Star Sports",
-          "region": "India",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
-        },
-        {
-          "channel": "TNT Sports",
-          "region": "United Kingdom",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/tnt_sports.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 148041,
-      "category": "International",
-      "series": "England tour of South Africa, 2026-27",
-      "match_desc": "2nd Test, Day 2",
-      "match_format": "TEST",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "SUN, DEC 27 2026",
-        "time_utc": "2026-12-27 08:00 UTC",
-        "timestamp_millis": 1798358400000
-      },
-      "teams": {
-        "team1": {
-          "id": 11,
-          "name": "South Africa",
-          "short_name": "RSA"
-        },
-        "team2": {
-          "id": 9,
-          "name": "England",
-          "short_name": "ENG"
-        }
-      },
-      "venue": {
-        "ground": "SuperSport Park",
-        "city": "Centurion",
-        "country": "South Africa"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 151668,
-      "category": "International",
-      "series": "Sri Lanka tour of India, 2026",
-      "match_desc": "3rd T20I",
-      "match_format": "T20",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "SUN, DEC 27 2026",
-        "time_utc": "2026-12-27 13:30 UTC",
-        "timestamp_millis": 1798378200000
-      },
-      "teams": {
-        "team1": {
-          "id": 2,
-          "name": "India",
-          "short_name": "IND"
-        },
-        "team2": {
-          "id": 5,
-          "name": "Sri Lanka",
-          "short_name": "SL"
-        }
-      },
-      "venue": {
-        "ground": "Maharashtra Cricket Association Stadium",
-        "city": "Pune",
-        "country": "India"
-      },
-      "broadcasters": [
-        {
-          "channel": "Sports18",
-          "region": "India (Host)",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sports18.svg"
-        },
-        {
-          "channel": "JioCinema",
-          "region": "India (Host)",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/jiocinema.svg"
-        },
-        {
-          "channel": "TNT Sports",
-          "region": "United Kingdom",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/tnt_sports.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & Canada",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 151239,
-      "category": "International",
-      "series": "New Zealand tour of Australia, 2026-27",
-      "match_desc": "3rd Test, Day 3",
-      "match_format": "TEST",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "MON, DEC 28 2026",
-        "time_utc": "2026-12-27 23:30 UTC",
-        "timestamp_millis": 1798414200000
-      },
-      "teams": {
-        "team1": {
-          "id": 4,
-          "name": "Australia",
-          "short_name": "AUS"
-        },
-        "team2": {
-          "id": 13,
-          "name": "New Zealand",
-          "short_name": "NZ"
-        }
-      },
-      "venue": {
-        "ground": "Melbourne Cricket Ground",
-        "city": "Melbourne",
-        "country": "Australia"
-      },
-      "broadcasters": [
-        {
-          "channel": "Seven Network",
-          "region": "Australia (Host)",
-          "type": "Free-to-Air",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/channel7.svg"
-        },
-        {
-          "channel": "Fox Cricket",
-          "region": "Australia (Host)",
-          "type": "TV & Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
-        },
-        {
-          "channel": "Star Sports",
-          "region": "India",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
-        },
-        {
-          "channel": "TNT Sports",
-          "region": "United Kingdom",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/tnt_sports.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 148041,
-      "category": "International",
-      "series": "England tour of South Africa, 2026-27",
-      "match_desc": "2nd Test, Day 3",
-      "match_format": "TEST",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "MON, DEC 28 2026",
-        "time_utc": "2026-12-28 08:00 UTC",
-        "timestamp_millis": 1798444800000
-      },
-      "teams": {
-        "team1": {
-          "id": 11,
-          "name": "South Africa",
-          "short_name": "RSA"
-        },
-        "team2": {
-          "id": 9,
-          "name": "England",
-          "short_name": "ENG"
-        }
-      },
-      "venue": {
-        "ground": "SuperSport Park",
-        "city": "Centurion",
-        "country": "South Africa"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 151239,
-      "category": "International",
-      "series": "New Zealand tour of Australia, 2026-27",
-      "match_desc": "3rd Test, Day 4",
-      "match_format": "TEST",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "TUE, DEC 29 2026",
-        "time_utc": "2026-12-28 23:30 UTC",
-        "timestamp_millis": 1798500600000
-      },
-      "teams": {
-        "team1": {
-          "id": 4,
-          "name": "Australia",
-          "short_name": "AUS"
-        },
-        "team2": {
-          "id": 13,
-          "name": "New Zealand",
-          "short_name": "NZ"
-        }
-      },
-      "venue": {
-        "ground": "Melbourne Cricket Ground",
-        "city": "Melbourne",
-        "country": "Australia"
-      },
-      "broadcasters": [
-        {
-          "channel": "Seven Network",
-          "region": "Australia (Host)",
-          "type": "Free-to-Air",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/channel7.svg"
-        },
-        {
-          "channel": "Fox Cricket",
-          "region": "Australia (Host)",
-          "type": "TV & Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
-        },
-        {
-          "channel": "Star Sports",
-          "region": "India",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
-        },
-        {
-          "channel": "TNT Sports",
-          "region": "United Kingdom",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/tnt_sports.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 148041,
-      "category": "International",
-      "series": "England tour of South Africa, 2026-27",
-      "match_desc": "2nd Test, Day 4",
-      "match_format": "TEST",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "TUE, DEC 29 2026",
-        "time_utc": "2026-12-29 08:00 UTC",
-        "timestamp_millis": 1798531200000
-      },
-      "teams": {
-        "team1": {
-          "id": 11,
-          "name": "South Africa",
-          "short_name": "RSA"
-        },
-        "team2": {
-          "id": 9,
-          "name": "England",
-          "short_name": "ENG"
-        }
-      },
-      "venue": {
-        "ground": "SuperSport Park",
-        "city": "Centurion",
-        "country": "South Africa"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 151239,
-      "category": "International",
-      "series": "New Zealand tour of Australia, 2026-27",
-      "match_desc": "3rd Test, Day 5",
-      "match_format": "TEST",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "WED, DEC 30 2026",
-        "time_utc": "2026-12-29 23:30 UTC",
-        "timestamp_millis": 1798587000000
-      },
-      "teams": {
-        "team1": {
-          "id": 4,
-          "name": "Australia",
-          "short_name": "AUS"
-        },
-        "team2": {
-          "id": 13,
-          "name": "New Zealand",
-          "short_name": "NZ"
-        }
-      },
-      "venue": {
-        "ground": "Melbourne Cricket Ground",
-        "city": "Melbourne",
-        "country": "Australia"
-      },
-      "broadcasters": [
-        {
-          "channel": "Seven Network",
-          "region": "Australia (Host)",
-          "type": "Free-to-Air",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/channel7.svg"
-        },
-        {
-          "channel": "Fox Cricket",
-          "region": "Australia (Host)",
-          "type": "TV & Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
-        },
-        {
-          "channel": "Star Sports",
-          "region": "India",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
-        },
-        {
-          "channel": "TNT Sports",
-          "region": "United Kingdom",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/tnt_sports.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 148041,
-      "category": "International",
-      "series": "England tour of South Africa, 2026-27",
-      "match_desc": "2nd Test, Day 5",
-      "match_format": "TEST",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "WED, DEC 30 2026",
-        "time_utc": "2026-12-30 08:00 UTC",
-        "timestamp_millis": 1798617600000
-      },
-      "teams": {
-        "team1": {
-          "id": 11,
-          "name": "South Africa",
-          "short_name": "RSA"
-        },
-        "team2": {
-          "id": 9,
-          "name": "England",
-          "short_name": "ENG"
-        }
-      },
-      "venue": {
-        "ground": "SuperSport Park",
-        "city": "Centurion",
-        "country": "South Africa"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
     {
       "match_id": 148050,
       "category": "International",
@@ -1243,6 +739,56 @@
       ]
     },
     {
+      "match_id": 148061,
+      "category": "International",
+      "series": "England tour of South Africa, 2026-27",
+      "match_desc": "1st ODI",
+      "match_format": "ODI",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "SUN, JAN 10 2027",
+        "time_utc": "2027-01-10 08:00 UTC",
+        "timestamp_millis": 1799568000000
+      },
+      "teams": {
+        "team1": {
+          "id": 11,
+          "name": "South Africa",
+          "short_name": "RSA"
+        },
+        "team2": {
+          "id": 9,
+          "name": "England",
+          "short_name": "ENG"
+        }
+      },
+      "venue": {
+        "ground": "Boland Park",
+        "city": "Paarl",
+        "country": "South Africa"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
       "match_id": 167537,
       "category": "T20 Leagues",
       "series": "Big Bash League 2026-27",
@@ -1765,56 +1311,6 @@
       ]
     },
     {
-      "match_id": 166173,
-      "category": "Domestic",
-      "series": "Vijay Hazare Trophy Elite 2026-27",
-      "match_desc": "Group B",
-      "match_format": "ODI",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "SUN, DEC 27 2026",
-        "time_utc": "2026-12-27 03:30 UTC",
-        "timestamp_millis": 1798342200000
-      },
-      "teams": {
-        "team1": {
-          "id": 242,
-          "name": "Hyderabad",
-          "short_name": "HYD"
-        },
-        "team2": {
-          "id": 243,
-          "name": "Jharkhand",
-          "short_name": "JHKD"
-        }
-      },
-      "venue": {
-        "ground": "KSCA Cricket Ground",
-        "city": "Alur",
-        "country": "India"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
       "match_id": 171920,
       "category": "Domestic",
       "series": "CSA Four-Day Series Division One 2026-27",
@@ -1839,7 +1335,7 @@
         }
       },
       "venue": {
-        "ground": "Senwes Park",
+        "ground": "North-West University No1 Ground",
         "city": "Potchefstroom",
         "country": "South Africa"
       },
@@ -2001,154 +1497,6 @@
       ]
     },
     {
-      "match_id": 179391,
-      "category": "Domestic",
-      "series": "Indian Softball Cricket League 2026",
-      "match_desc": "Qualifier 3 (Winner of 60th and Winner of 90th)",
-      "match_format": "T20",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "SUN, DEC 27 2026",
-        "time_utc": "2026-12-27 13:30 UTC",
-        "timestamp_millis": 1798378200000
-      },
-      "teams": {
-        "team1": {
-          "id": 3783,
-          "name": "Gujarat Badgers",
-          "short_name": "GB"
-        },
-        "team2": {
-          "id": 3853,
-          "name": "Mumbai Royals",
-          "short_name": "MUMR"
-        }
-      },
-      "venue": {
-        "ground": "Acharya Stadium",
-        "city": "Bengaluru",
-        "country": "India"
-      },
-      "broadcasters": [
-        {
-          "channel": "Star Sports",
-          "region": "India / Subcontinent",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
-        },
-        {
-          "channel": "Disney+ Hotstar",
-          "region": "India / Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/hotstar.svg"
-        },
-        {
-          "channel": "Sky Sports Cricket",
-          "region": "United Kingdom",
-          "type": "TV & Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & Canada",
-          "type": "TV & Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        },
-        {
-          "channel": "Fox Cricket",
-          "region": "Australia",
-          "type": "TV & Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
-        },
-        {
-          "channel": "SuperSport",
-          "region": "South Africa",
-          "type": "TV & Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/supersport.svg"
-        },
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 179383,
-      "category": "Domestic",
-      "series": "Indian Softball Cricket League 2026",
-      "match_desc": "Qualifier 4 (Winner of 61st and Winner of 89th)",
-      "match_format": "T20",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "SUN, DEC 27 2026",
-        "time_utc": "2026-12-27 15:30 UTC",
-        "timestamp_millis": 1798385400000
-      },
-      "teams": {
-        "team1": {
-          "id": 3773,
-          "name": "WB Maa Dugga Warriors",
-          "short_name": "WBMW"
-        },
-        "team2": {
-          "id": 3877,
-          "name": "Rajasthani Yodhas",
-          "short_name": "RAJY"
-        }
-      },
-      "venue": {
-        "ground": "Acharya Stadium",
-        "city": "Bengaluru",
-        "country": "India"
-      },
-      "broadcasters": [
-        {
-          "channel": "Star Sports",
-          "region": "India / Subcontinent",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
-        },
-        {
-          "channel": "Disney+ Hotstar",
-          "region": "India / Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/hotstar.svg"
-        },
-        {
-          "channel": "Sky Sports Cricket",
-          "region": "United Kingdom",
-          "type": "TV & Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & Canada",
-          "type": "TV & Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        },
-        {
-          "channel": "Fox Cricket",
-          "region": "Australia",
-          "type": "TV & Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
-        },
-        {
-          "channel": "SuperSport",
-          "region": "South Africa",
-          "type": "TV & Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/supersport.svg"
-        },
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        }
-      ]
-    },
-    {
       "match_id": 171910,
       "category": "Domestic",
       "series": "CSA Four-Day Series Division One 2026-27",
@@ -2297,7 +1645,7 @@
         }
       },
       "venue": {
-        "ground": "Senwes Park",
+        "ground": "North-West University No1 Ground",
         "city": "Potchefstroom",
         "country": "South Africa"
       },
@@ -2353,9 +1701,9 @@
           "short_name": "UPK"
         },
         "team2": {
-          "id": 106,
-          "name": "TBC",
-          "short_name": "TBC"
+          "id": 3877,
+          "name": "Rajasthani Yodhas",
+          "short_name": "RAJY"
         }
       },
       "venue": {
@@ -3209,7 +2557,7 @@
         }
       },
       "venue": {
-        "ground": "Senwes Park",
+        "ground": "North-West University No1 Ground",
         "city": "Potchefstroom",
         "country": "South Africa"
       },
@@ -3389,9 +2737,9 @@
           "short_name": "MSS"
         },
         "team2": {
-          "id": 106,
-          "name": "TBC",
-          "short_name": "TBC"
+          "id": 3783,
+          "name": "Gujarat Badgers",
+          "short_name": "GB"
         }
       },
       "venue": {
@@ -3507,7 +2855,7 @@
         }
       },
       "venue": {
-        "ground": "Senwes Park",
+        "ground": "North-West University No1 Ground",
         "city": "Potchefstroom",
         "country": "South Africa"
       },
