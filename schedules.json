@@ -1,8 +1,8 @@
 {
   "metadata": {
     "title": "Cricket Match Schedules & Broadcasters",
-    "last_updated_utc": "2026-12-30T03:50:50.876844+00:00",
-    "total_matches": 36,
+    "last_updated_utc": "2026-12-30T13:14:45.697265+00:00",
+    "total_matches": 37,
     "categories": [
       "International",
       "T20 Leagues",
@@ -789,218 +789,6 @@
       ]
     },
     {
-      "match_id": 175861,
-      "category": "T20 Leagues",
-      "series": "Super Smash 2026-27",
-      "match_desc": "4th Match",
-      "match_format": "T20",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "WED, DEC 30 2026",
-        "time_utc": "2026-12-30 02:45 UTC",
-        "timestamp_millis": 1798598700000
-      },
-      "teams": {
-        "team1": {
-          "id": 312,
-          "name": "Canterbury",
-          "short_name": "CNTBRY"
-        },
-        "team2": {
-          "id": 186,
-          "name": "Auckland",
-          "short_name": "AKL"
-        }
-      },
-      "venue": {
-        "ground": "Hagley Oval",
-        "city": "Christchurch",
-        "country": "New Zealand"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 175871,
-      "category": "T20 Leagues",
-      "series": "Super Smash 2026-27",
-      "match_desc": "5th Match",
-      "match_format": "T20",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "WED, DEC 30 2026",
-        "time_utc": "2026-12-30 03:20 UTC",
-        "timestamp_millis": 1798600800000
-      },
-      "teams": {
-        "team1": {
-          "id": 105,
-          "name": "Otago",
-          "short_name": "OTG"
-        },
-        "team2": {
-          "id": 314,
-          "name": "Wellington",
-          "short_name": "WEL"
-        }
-      },
-      "venue": {
-        "ground": "Molyneux Park",
-        "city": "Alexandra",
-        "country": "New Zealand"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 175877,
-      "category": "T20 Leagues",
-      "series": "Super Smash 2026-27",
-      "match_desc": "6th Match",
-      "match_format": "T20",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "WED, DEC 30 2026",
-        "time_utc": "2026-12-30 04:45 UTC",
-        "timestamp_millis": 1798605900000
-      },
-      "teams": {
-        "team1": {
-          "id": 294,
-          "name": "Northern Districts",
-          "short_name": "ND"
-        },
-        "team2": {
-          "id": 156,
-          "name": "Central Stags",
-          "short_name": "CEN"
-        }
-      },
-      "venue": {
-        "ground": "Seddon Park",
-        "city": "Hamilton",
-        "country": "New Zealand"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 167550,
-      "category": "T20 Leagues",
-      "series": "Big Bash League 2026-27",
-      "match_desc": "17th Match",
-      "match_format": "T20",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "WED, DEC 30 2026",
-        "time_utc": "2026-12-30 08:15 UTC",
-        "timestamp_millis": 1798618500000
-      },
-      "teams": {
-        "team1": {
-          "id": 197,
-          "name": "Perth Scorchers",
-          "short_name": "PRS"
-        },
-        "team2": {
-          "id": 192,
-          "name": "Sydney Thunder",
-          "short_name": "SYT"
-        }
-      },
-      "venue": {
-        "ground": "Perth Stadium",
-        "city": "Perth",
-        "country": "Australia"
-      },
-      "broadcasters": [
-        {
-          "channel": "Seven Network",
-          "region": "Australia",
-          "type": "Free-to-Air TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/channel7.svg"
-        },
-        {
-          "channel": "Fox Cricket",
-          "region": "Australia",
-          "type": "Subscription TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
-        },
-        {
-          "channel": "Star Sports",
-          "region": "India",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
-        },
-        {
-          "channel": "Sky Sports Cricket",
-          "region": "United Kingdom",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
       "match_id": 167557,
       "category": "T20 Leagues",
       "series": "Big Bash League 2026-27",
@@ -1425,6 +1213,280 @@
       "venue": {
         "ground": "Manuka Oval",
         "city": "Canberra",
+        "country": "Australia"
+      },
+      "broadcasters": [
+        {
+          "channel": "Seven Network",
+          "region": "Australia",
+          "type": "Free-to-Air TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/channel7.svg"
+        },
+        {
+          "channel": "Fox Cricket",
+          "region": "Australia",
+          "type": "Subscription TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
+        },
+        {
+          "channel": "Star Sports",
+          "region": "India",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
+        },
+        {
+          "channel": "Sky Sports Cricket",
+          "region": "United Kingdom",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 175901,
+      "category": "T20 Leagues",
+      "series": "Super Smash 2026-27",
+      "match_desc": "10th Match",
+      "match_format": "T20",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "MON, JAN 04 2027",
+        "time_utc": "2027-01-04 02:00 UTC",
+        "timestamp_millis": 1799028000000
+      },
+      "teams": {
+        "team1": {
+          "id": 314,
+          "name": "Wellington",
+          "short_name": "WEL"
+        },
+        "team2": {
+          "id": 294,
+          "name": "Northern Districts",
+          "short_name": "ND"
+        }
+      },
+      "venue": {
+        "ground": "Basin Reserve",
+        "city": "Wellington",
+        "country": "New Zealand"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 175911,
+      "category": "T20 Leagues",
+      "series": "Super Smash 2026-27",
+      "match_desc": "11th Match",
+      "match_format": "T20",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "MON, JAN 04 2027",
+        "time_utc": "2027-01-04 03:25 UTC",
+        "timestamp_millis": 1799033100000
+      },
+      "teams": {
+        "team1": {
+          "id": 186,
+          "name": "Auckland",
+          "short_name": "AKL"
+        },
+        "team2": {
+          "id": 156,
+          "name": "Central Stags",
+          "short_name": "CEN"
+        }
+      },
+      "venue": {
+        "ground": "Eden Park Outer Oval",
+        "city": "Auckland",
+        "country": "New Zealand"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 175921,
+      "category": "T20 Leagues",
+      "series": "Super Smash 2026-27",
+      "match_desc": "12th Match",
+      "match_format": "T20",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "MON, JAN 04 2027",
+        "time_utc": "2027-01-04 04:45 UTC",
+        "timestamp_millis": 1799037900000
+      },
+      "teams": {
+        "team1": {
+          "id": 312,
+          "name": "Canterbury",
+          "short_name": "CNTBRY"
+        },
+        "team2": {
+          "id": 105,
+          "name": "Otago",
+          "short_name": "OTG"
+        }
+      },
+      "venue": {
+        "ground": "Hagley Oval",
+        "city": "Christchurch",
+        "country": "New Zealand"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 167591,
+      "category": "T20 Leagues",
+      "series": "Big Bash League 2026-27",
+      "match_desc": "23rd Match",
+      "match_format": "T20",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "MON, JAN 04 2027",
+        "time_utc": "2027-01-04 07:05 UTC",
+        "timestamp_millis": 1799046300000
+      },
+      "teams": {
+        "team1": {
+          "id": 196,
+          "name": "Melbourne Stars",
+          "short_name": "MLS"
+        },
+        "team2": {
+          "id": 195,
+          "name": "Melbourne Renegades",
+          "short_name": "MLR"
+        }
+      },
+      "venue": {
+        "ground": "Melbourne Cricket Ground",
+        "city": "Melbourne",
+        "country": "Australia"
+      },
+      "broadcasters": [
+        {
+          "channel": "Seven Network",
+          "region": "Australia",
+          "type": "Free-to-Air TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/channel7.svg"
+        },
+        {
+          "channel": "Fox Cricket",
+          "region": "Australia",
+          "type": "Subscription TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
+        },
+        {
+          "channel": "Star Sports",
+          "region": "India",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
+        },
+        {
+          "channel": "Sky Sports Cricket",
+          "region": "United Kingdom",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 167600,
+      "category": "T20 Leagues",
+      "series": "Big Bash League 2026-27",
+      "match_desc": "24th Match",
+      "match_format": "T20",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "MON, JAN 04 2027",
+        "time_utc": "2027-01-04 10:15 UTC",
+        "timestamp_millis": 1799057700000
+      },
+      "teams": {
+        "team1": {
+          "id": 197,
+          "name": "Perth Scorchers",
+          "short_name": "PRS"
+        },
+        "team2": {
+          "id": 193,
+          "name": "Brisbane Heat",
+          "short_name": "BRH"
+        }
+      },
+      "venue": {
+        "ground": "Perth Stadium",
+        "city": "Perth",
         "country": "Australia"
       },
       "broadcasters": [
