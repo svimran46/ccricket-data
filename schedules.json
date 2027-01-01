@@ -1,8 +1,8 @@
 {
   "metadata": {
     "title": "Cricket Match Schedules & Broadcasters",
-    "last_updated_utc": "2027-01-01T04:11:07.882811+00:00",
-    "total_matches": 35,
+    "last_updated_utc": "2027-01-01T13:59:58.401555+00:00",
+    "total_matches": 34,
     "categories": [
       "International",
       "T20 Leagues",
@@ -789,130 +789,6 @@
       ]
     },
     {
-      "match_id": 167567,
-      "category": "T20 Leagues",
-      "series": "Big Bash League 2026-27",
-      "match_desc": "19th Match",
-      "match_format": "T20",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "FRI, JAN 01 2027",
-        "time_utc": "2027-01-01 05:00 UTC",
-        "timestamp_millis": 1798779600000
-      },
-      "teams": {
-        "team1": {
-          "id": 195,
-          "name": "Melbourne Renegades",
-          "short_name": "MLR"
-        },
-        "team2": {
-          "id": 198,
-          "name": "Sydney Sixers",
-          "short_name": "SYS"
-        }
-      },
-      "venue": {
-        "ground": "Melbourne Cricket Ground",
-        "city": "Melbourne",
-        "country": "Australia"
-      },
-      "broadcasters": [
-        {
-          "channel": "Seven Network",
-          "region": "Australia",
-          "type": "Free-to-Air TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/channel7.svg"
-        },
-        {
-          "channel": "Fox Cricket",
-          "region": "Australia",
-          "type": "Subscription TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
-        },
-        {
-          "channel": "Star Sports",
-          "region": "India",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
-        },
-        {
-          "channel": "Sky Sports Cricket",
-          "region": "United Kingdom",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 167571,
-      "category": "T20 Leagues",
-      "series": "Big Bash League 2026-27",
-      "match_desc": "20th Match",
-      "match_format": "T20",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "FRI, JAN 01 2027",
-        "time_utc": "2027-01-01 08:15 UTC",
-        "timestamp_millis": 1798791300000
-      },
-      "teams": {
-        "team1": {
-          "id": 193,
-          "name": "Brisbane Heat",
-          "short_name": "BRH"
-        },
-        "team2": {
-          "id": 194,
-          "name": "Hobart Hurricanes",
-          "short_name": "HBH"
-        }
-      },
-      "venue": {
-        "ground": "The Gabba",
-        "city": "Brisbane",
-        "country": "Australia"
-      },
-      "broadcasters": [
-        {
-          "channel": "Seven Network",
-          "region": "Australia",
-          "type": "Free-to-Air TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/channel7.svg"
-        },
-        {
-          "channel": "Fox Cricket",
-          "region": "Australia",
-          "type": "Subscription TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
-        },
-        {
-          "channel": "Star Sports",
-          "region": "India",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
-        },
-        {
-          "channel": "Sky Sports Cricket",
-          "region": "United Kingdom",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
       "match_id": 175881,
       "category": "T20 Leagues",
       "series": "Super Smash 2026-27",
@@ -1523,6 +1399,68 @@
       ]
     },
     {
+      "match_id": 167617,
+      "category": "T20 Leagues",
+      "series": "Big Bash League 2026-27",
+      "match_desc": "26th Match",
+      "match_format": "T20",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "WED, JAN 06 2027",
+        "time_utc": "2027-01-06 08:15 UTC",
+        "timestamp_millis": 1799223300000
+      },
+      "teams": {
+        "team1": {
+          "id": 199,
+          "name": "Adelaide Strikers",
+          "short_name": "ADS"
+        },
+        "team2": {
+          "id": 195,
+          "name": "Melbourne Renegades",
+          "short_name": "MLR"
+        }
+      },
+      "venue": {
+        "ground": "Adelaide Oval",
+        "city": "Adelaide",
+        "country": "Australia"
+      },
+      "broadcasters": [
+        {
+          "channel": "Seven Network",
+          "region": "Australia",
+          "type": "Free-to-Air TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/channel7.svg"
+        },
+        {
+          "channel": "Fox Cricket",
+          "region": "Australia",
+          "type": "Subscription TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
+        },
+        {
+          "channel": "Star Sports",
+          "region": "India",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
+        },
+        {
+          "channel": "Sky Sports Cricket",
+          "region": "United Kingdom",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
       "match_id": 166437,
       "category": "Domestic",
       "series": "Vijay Hazare Trophy Elite 2026-27",
@@ -1531,8 +1469,8 @@
       "status": "Scheduled",
       "schedule": {
         "date": "SAT, JAN 02 2027",
-        "time_utc": "2027-01-02 03:30 UTC",
-        "timestamp_millis": 1798860600000
+        "time_utc": "2027-01-02 03:00 UTC",
+        "timestamp_millis": 1798858800000
       },
       "teams": {
         "team1": {
@@ -1581,8 +1519,8 @@
       "status": "Scheduled",
       "schedule": {
         "date": "SAT, JAN 02 2027",
-        "time_utc": "2027-01-02 03:30 UTC",
-        "timestamp_millis": 1798860600000
+        "time_utc": "2027-01-02 03:00 UTC",
+        "timestamp_millis": 1798858800000
       },
       "teams": {
         "team1": {
