@@ -1,8 +1,8 @@
 {
   "metadata": {
     "title": "Cricket Match Schedules & Broadcasters",
-    "last_updated_utc": "2027-01-01T22:56:57.631467+00:00",
-    "total_matches": 34,
+    "last_updated_utc": "2027-01-02T03:47:06.056858+00:00",
+    "total_matches": 32,
     "categories": [
       "International",
       "T20 Leagues",
@@ -789,56 +789,6 @@
       ]
     },
     {
-      "match_id": 175881,
-      "category": "T20 Leagues",
-      "series": "Super Smash 2026-27",
-      "match_desc": "7th Match",
-      "match_format": "T20",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "SAT, JAN 02 2027",
-        "time_utc": "2027-01-02 02:45 UTC",
-        "timestamp_millis": 1798857900000
-      },
-      "teams": {
-        "team1": {
-          "id": 156,
-          "name": "Central Stags",
-          "short_name": "CEN"
-        },
-        "team2": {
-          "id": 312,
-          "name": "Canterbury",
-          "short_name": "CNTBRY"
-        }
-      },
-      "venue": {
-        "ground": "Pukekura Park",
-        "city": "New Plymouth",
-        "country": "New Zealand"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
       "match_id": 175890,
       "category": "T20 Leagues",
       "series": "Super Smash 2026-27",
@@ -865,56 +815,6 @@
       "venue": {
         "ground": "Seddon Park",
         "city": "Hamilton",
-        "country": "New Zealand"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 175897,
-      "category": "T20 Leagues",
-      "series": "Super Smash 2026-27",
-      "match_desc": "9th Match",
-      "match_format": "T20",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "SAT, JAN 02 2027",
-        "time_utc": "2027-01-02 03:15 UTC",
-        "timestamp_millis": 1798859700000
-      },
-      "teams": {
-        "team1": {
-          "id": 314,
-          "name": "Wellington",
-          "short_name": "WEL"
-        },
-        "team2": {
-          "id": 105,
-          "name": "Otago",
-          "short_name": "OTG"
-        }
-      },
-      "venue": {
-        "ground": "Basin Reserve",
-        "city": "Wellington",
         "country": "New Zealand"
       },
       "broadcasters": [
@@ -1569,8 +1469,8 @@
       "status": "Scheduled",
       "schedule": {
         "date": "SUN, JAN 03 2027",
-        "time_utc": "2027-01-03 03:30 UTC",
-        "timestamp_millis": 1798947000000
+        "time_utc": "2027-01-03 03:00 UTC",
+        "timestamp_millis": 1798945200000
       },
       "teams": {
         "team1": {
@@ -1619,8 +1519,8 @@
       "status": "Scheduled",
       "schedule": {
         "date": "SUN, JAN 03 2027",
-        "time_utc": "2027-01-03 03:30 UTC",
-        "timestamp_millis": 1798947000000
+        "time_utc": "2027-01-03 03:00 UTC",
+        "timestamp_millis": 1798945200000
       },
       "teams": {
         "team1": {
