@@ -1,8 +1,8 @@
 {
   "metadata": {
     "title": "Cricket Match Schedules & Broadcasters",
-    "last_updated_utc": "2027-01-02T03:47:06.056858+00:00",
-    "total_matches": 32,
+    "last_updated_utc": "2027-01-02T12:41:24.573283+00:00",
+    "total_matches": 37,
     "categories": [
       "International",
       "T20 Leagues",
@@ -789,118 +789,6 @@
       ]
     },
     {
-      "match_id": 175890,
-      "category": "T20 Leagues",
-      "series": "Super Smash 2026-27",
-      "match_desc": "8th Match",
-      "match_format": "T20",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "SAT, JAN 02 2027",
-        "time_utc": "2027-01-02 02:45 UTC",
-        "timestamp_millis": 1798857900000
-      },
-      "teams": {
-        "team1": {
-          "id": 294,
-          "name": "Northern Districts",
-          "short_name": "ND"
-        },
-        "team2": {
-          "id": 186,
-          "name": "Auckland",
-          "short_name": "AKL"
-        }
-      },
-      "venue": {
-        "ground": "Seddon Park",
-        "city": "Hamilton",
-        "country": "New Zealand"
-      },
-      "broadcasters": [
-        {
-          "channel": "ICC.tv",
-          "region": "Global",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
-        },
-        {
-          "channel": "FanCode",
-          "region": "Subcontinent",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA & North America",
-          "type": "Digital",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
-      "match_id": 167573,
-      "category": "T20 Leagues",
-      "series": "Big Bash League 2026-27",
-      "match_desc": "21st Match",
-      "match_format": "T20",
-      "status": "Scheduled",
-      "schedule": {
-        "date": "SAT, JAN 02 2027",
-        "time_utc": "2027-01-02 08:15 UTC",
-        "timestamp_millis": 1798877700000
-      },
-      "teams": {
-        "team1": {
-          "id": 192,
-          "name": "Sydney Thunder",
-          "short_name": "SYT"
-        },
-        "team2": {
-          "id": 197,
-          "name": "Perth Scorchers",
-          "short_name": "PRS"
-        }
-      },
-      "venue": {
-        "ground": "Sydney Showground Stadium",
-        "city": "Sydney",
-        "country": "Australia"
-      },
-      "broadcasters": [
-        {
-          "channel": "Seven Network",
-          "region": "Australia",
-          "type": "Free-to-Air TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/channel7.svg"
-        },
-        {
-          "channel": "Fox Cricket",
-          "region": "Australia",
-          "type": "Subscription TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
-        },
-        {
-          "channel": "Star Sports",
-          "region": "India",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
-        },
-        {
-          "channel": "Sky Sports Cricket",
-          "region": "United Kingdom",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
-        },
-        {
-          "channel": "Willow TV",
-          "region": "USA",
-          "type": "TV",
-          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
-        }
-      ]
-    },
-    {
       "match_id": 167581,
       "category": "T20 Leagues",
       "series": "Big Bash League 2026-27",
@@ -1361,33 +1249,33 @@
       ]
     },
     {
-      "match_id": 166437,
-      "category": "Domestic",
-      "series": "Vijay Hazare Trophy Elite 2026-27",
-      "match_desc": "1st Quarter-Final (A1 v C2)",
-      "match_format": "ODI",
+      "match_id": 175931,
+      "category": "T20 Leagues",
+      "series": "Super Smash 2026-27",
+      "match_desc": "13th Match",
+      "match_format": "T20",
       "status": "Scheduled",
       "schedule": {
-        "date": "SAT, JAN 02 2027",
-        "time_utc": "2027-01-02 03:00 UTC",
-        "timestamp_millis": 1798858800000
+        "date": "THU, JAN 07 2027",
+        "time_utc": "2027-01-07 02:45 UTC",
+        "timestamp_millis": 1799289900000
       },
       "teams": {
         "team1": {
-          "id": 248,
-          "name": "Vidarbha",
-          "short_name": "VID"
+          "id": 312,
+          "name": "Canterbury",
+          "short_name": "CNTBRY"
         },
         "team2": {
-          "id": 375,
-          "name": "Chhattisgarh",
-          "short_name": "CG"
+          "id": 294,
+          "name": "Northern Districts",
+          "short_name": "ND"
         }
       },
       "venue": {
-        "ground": "ACA-VDCA Cricket Stadium",
-        "city": "Visakhapatnam",
-        "country": "India"
+        "ground": "Hagley Oval",
+        "city": "Christchurch",
+        "country": "New Zealand"
       },
       "broadcasters": [
         {
@@ -1411,33 +1299,195 @@
       ]
     },
     {
-      "match_id": 166447,
-      "category": "Domestic",
-      "series": "Vijay Hazare Trophy Elite 2026-27",
-      "match_desc": "2nd Quarter-Final (B1 v D2)",
-      "match_format": "ODI",
+      "match_id": 175937,
+      "category": "T20 Leagues",
+      "series": "Super Smash 2026-27",
+      "match_desc": "14th Match",
+      "match_format": "T20",
       "status": "Scheduled",
       "schedule": {
-        "date": "SAT, JAN 02 2027",
-        "time_utc": "2027-01-02 03:00 UTC",
-        "timestamp_millis": 1798858800000
+        "date": "THU, JAN 07 2027",
+        "time_utc": "2027-01-07 03:15 UTC",
+        "timestamp_millis": 1799291700000
       },
       "teams": {
         "team1": {
-          "id": 95,
-          "name": "Mumbai",
-          "short_name": "MUM"
+          "id": 314,
+          "name": "Wellington",
+          "short_name": "WEL"
         },
         "team2": {
-          "id": 93,
-          "name": "Uttar Pradesh",
-          "short_name": "UP"
+          "id": 156,
+          "name": "Central Stags",
+          "short_name": "CEN"
         }
       },
       "venue": {
-        "ground": "Dr PVG Raju ACA Sports Complex",
-        "city": "Vizianagaram, Andhra Pradesh",
-        "country": "India"
+        "ground": "Basin Reserve",
+        "city": "Wellington",
+        "country": "New Zealand"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 175947,
+      "category": "T20 Leagues",
+      "series": "Super Smash 2026-27",
+      "match_desc": "15th Match",
+      "match_format": "T20",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "THU, JAN 07 2027",
+        "time_utc": "2027-01-07 03:20 UTC",
+        "timestamp_millis": 1799292000000
+      },
+      "teams": {
+        "team1": {
+          "id": 105,
+          "name": "Otago",
+          "short_name": "OTG"
+        },
+        "team2": {
+          "id": 186,
+          "name": "Auckland",
+          "short_name": "AKL"
+        }
+      },
+      "venue": {
+        "ground": "University Oval",
+        "city": "Dunedin",
+        "country": "New Zealand"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 167623,
+      "category": "T20 Leagues",
+      "series": "Big Bash League 2026-27",
+      "match_desc": "27th Match",
+      "match_format": "T20",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "THU, JAN 07 2027",
+        "time_utc": "2027-01-07 08:15 UTC",
+        "timestamp_millis": 1799309700000
+      },
+      "teams": {
+        "team1": {
+          "id": 196,
+          "name": "Melbourne Stars",
+          "short_name": "MLS"
+        },
+        "team2": {
+          "id": 198,
+          "name": "Sydney Sixers",
+          "short_name": "SYS"
+        }
+      },
+      "venue": {
+        "ground": "Melbourne Cricket Ground",
+        "city": "Melbourne",
+        "country": "Australia"
+      },
+      "broadcasters": [
+        {
+          "channel": "Seven Network",
+          "region": "Australia",
+          "type": "Free-to-Air TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/channel7.svg"
+        },
+        {
+          "channel": "Fox Cricket",
+          "region": "Australia",
+          "type": "Subscription TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
+        },
+        {
+          "channel": "Star Sports",
+          "region": "India",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
+        },
+        {
+          "channel": "Sky Sports Cricket",
+          "region": "United Kingdom",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 185775,
+      "category": "T20 Leagues",
+      "series": "Afghanistan Premier League 2027",
+      "match_desc": "1st Match",
+      "match_format": "T20",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "THU, JAN 07 2027",
+        "time_utc": "2027-01-07 15:30 UTC",
+        "timestamp_millis": 1799335800000
+      },
+      "teams": {
+        "team1": {
+          "id": 4084,
+          "name": "Akcel United Kabul",
+          "short_name": "AUK"
+        },
+        "team2": {
+          "id": 4085,
+          "name": "Kandahar Warriors",
+          "short_name": "KDW"
+        }
+      },
+      "venue": {
+        "ground": "Sharjah Cricket Stadium",
+        "city": "Sharjah",
+        "country": "United Arab Emirates"
       },
       "broadcasters": [
         {
@@ -1574,9 +1624,9 @@
       },
       "teams": {
         "team1": {
-          "id": 106,
-          "name": "TBC",
-          "short_name": "TBC"
+          "id": 248,
+          "name": "Vidarbha",
+          "short_name": "VID"
         },
         "team2": {
           "id": 106,
@@ -1624,9 +1674,9 @@
       },
       "teams": {
         "team1": {
-          "id": 106,
-          "name": "TBC",
-          "short_name": "TBC"
+          "id": 95,
+          "name": "Mumbai",
+          "short_name": "MUM"
         },
         "team2": {
           "id": 106,
@@ -1733,6 +1783,242 @@
         "date": "THU, JAN 07 2027",
         "time_utc": "2027-01-07 08:00 UTC",
         "timestamp_millis": 1799308800000
+      },
+      "teams": {
+        "team1": {
+          "id": 912,
+          "name": "Limpopo",
+          "short_name": "LIMPO"
+        },
+        "team2": {
+          "id": 923,
+          "name": "Northern Cape",
+          "short_name": "NCAPE"
+        }
+      },
+      "venue": {
+        "ground": "Polokwane Cricket Club",
+        "city": "Polokwane",
+        "country": "South Africa"
+      },
+      "broadcasters": [
+        {
+          "channel": "SuperSport",
+          "region": "South Africa",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/supersport.svg"
+        },
+        {
+          "channel": "Sports18",
+          "region": "India",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sports18.svg"
+        },
+        {
+          "channel": "JioCinema",
+          "region": "India",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/jiocinema.svg"
+        },
+        {
+          "channel": "Sky Sports Cricket",
+          "region": "United Kingdom",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 185814,
+      "category": "Domestic",
+      "series": "England Under 19 tour of Australia, 2027",
+      "match_desc": "1st Youth ODI",
+      "match_format": "ODI",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "FRI, JAN 08 2027",
+        "time_utc": "2027-01-08 03:00 UTC",
+        "timestamp_millis": 1799377200000
+      },
+      "teams": {
+        "team1": {
+          "id": 129,
+          "name": "Australia U19",
+          "short_name": "AUSU19"
+        },
+        "team2": {
+          "id": 173,
+          "name": "England U19",
+          "short_name": "ENGU19"
+        }
+      },
+      "venue": {
+        "ground": "Phillip Oval Canberra, Australian Capital Territory",
+        "city": "Canberra",
+        "country": "Australia"
+      },
+      "broadcasters": [
+        {
+          "channel": "Seven Network",
+          "region": "Australia (Host)",
+          "type": "Free-to-Air",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/channel7.svg"
+        },
+        {
+          "channel": "Fox Cricket",
+          "region": "Australia (Host)",
+          "type": "TV & Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fox_cricket.svg"
+        },
+        {
+          "channel": "Star Sports",
+          "region": "India",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/star_sports.svg"
+        },
+        {
+          "channel": "TNT Sports",
+          "region": "United Kingdom",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/tnt_sports.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 166477,
+      "category": "Domestic",
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "match_desc": "Final",
+      "match_format": "ODI",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "FRI, JAN 08 2027",
+        "time_utc": "2027-01-08 08:00 UTC",
+        "timestamp_millis": 1799395200000
+      },
+      "teams": {
+        "team1": {
+          "id": 106,
+          "name": "TBC",
+          "short_name": "TBC"
+        },
+        "team2": {
+          "id": 106,
+          "name": "TBC",
+          "short_name": "TBC"
+        }
+      },
+      "venue": {
+        "ground": "ACA-VDCA Cricket Stadium",
+        "city": "Visakhapatnam",
+        "country": "India"
+      },
+      "broadcasters": [
+        {
+          "channel": "ICC.tv",
+          "region": "Global",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/icc_tv.svg"
+        },
+        {
+          "channel": "FanCode",
+          "region": "Subcontinent",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/fancode.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA & North America",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 172141,
+      "category": "Domestic",
+      "series": "CSA Three-Day Series Division Two 2026-27",
+      "match_desc": "16th Match, Day 2",
+      "match_format": "TEST",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "FRI, JAN 08 2027",
+        "time_utc": "2027-01-08 08:00 UTC",
+        "timestamp_millis": 1799395200000
+      },
+      "teams": {
+        "team1": {
+          "id": 1766,
+          "name": "KwaZulu-Natal Inland Tuskers",
+          "short_name": "KZNIN"
+        },
+        "team2": {
+          "id": 1768,
+          "name": "South Western Districts",
+          "short_name": "SWD"
+        }
+      },
+      "venue": {
+        "ground": "City Oval",
+        "city": "Pietermaritzburg",
+        "country": "South Africa"
+      },
+      "broadcasters": [
+        {
+          "channel": "SuperSport",
+          "region": "South Africa",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/supersport.svg"
+        },
+        {
+          "channel": "Sports18",
+          "region": "India",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sports18.svg"
+        },
+        {
+          "channel": "JioCinema",
+          "region": "India",
+          "type": "Digital",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/jiocinema.svg"
+        },
+        {
+          "channel": "Sky Sports Cricket",
+          "region": "United Kingdom",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/sky_sports.svg"
+        },
+        {
+          "channel": "Willow TV",
+          "region": "USA",
+          "type": "TV",
+          "logo": "https://raw.githubusercontent.com/svimran46/ccricket-data/main/assets/logos/willow_tv.svg"
+        }
+      ]
+    },
+    {
+      "match_id": 172150,
+      "category": "Domestic",
+      "series": "CSA Three-Day Series Division Two 2026-27",
+      "match_desc": "17th Match, Day 2",
+      "match_format": "TEST",
+      "status": "Scheduled",
+      "schedule": {
+        "date": "FRI, JAN 08 2027",
+        "time_utc": "2027-01-08 08:00 UTC",
+        "timestamp_millis": 1799395200000
       },
       "teams": {
         "team1": {
